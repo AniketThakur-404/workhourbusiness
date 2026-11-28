@@ -139,8 +139,17 @@ export default function Navbar() {
   const menuRef = useRef<HTMLButtonElement>(null);
   const searchRef = useRef<HTMLButtonElement>(null);
   const searchField = useRef<HTMLInputElement>(null);
+  const hoverCloseTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  function clearHoverTimer() {
+    if (hoverCloseTimer.current) {
+      clearTimeout(hoverCloseTimer.current);
+      hoverCloseTimer.current = null;
+    }
+  }
 
   function closeAll() {
+    clearHoverTimer();
     setMobileOpen(false);
     setSearchOpen(false);
     setOpenDropdown(null);
@@ -180,9 +189,12 @@ export default function Navbar() {
   }, [openDropdown]);
 
   function closeHoveredDropdown(label: string) {
-    setOpenDropdown((current) =>
-      current?.label === label && current.openedBy === "hover" ? null : current,
-    );
+    clearHoverTimer();
+    hoverCloseTimer.current = setTimeout(() => {
+      setOpenDropdown((current) =>
+        current?.label === label && current.openedBy === "hover" ? null : current,
+      );
+    }, 130);
   }
 
   const terms = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -264,6 +276,7 @@ export default function Navbar() {
               )
                 return;
 
+              clearHoverTimer();
               setOpenDropdown((current) =>
                 current?.label === label
                   ? current

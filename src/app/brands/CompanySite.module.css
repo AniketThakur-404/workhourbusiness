@@ -98,13 +98,15 @@
 }
 
 .navigation > a:not(.headerContact),
-.dropdown summary {
+.dropdownTrigger {
   padding-block: 12px;
+  transition: color 0.18s ease;
 }
 
 .navigation > a:not(.headerContact):hover,
 .navigation > a[aria-current="page"],
-.dropdown summary:hover,
+.dropdownTrigger a:hover,
+.dropdownTrigger a[aria-current="page"],
 .dropdownLinks a[aria-current="page"] {
   color: var(--navy);
   text-decoration: underline;
@@ -116,32 +118,50 @@
   position: relative;
 }
 
-.dropdown summary {
-  display: flex;
+.dropdownTrigger {
+  display: inline-flex;
   align-items: center;
-  gap: 10px;
-  list-style: none;
+  gap: 6px;
+}
+
+.dropdownToggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
   cursor: pointer;
+  transition: background-color 0.18s ease, transform 0.18s ease;
 }
 
-.dropdown summary::-webkit-details-marker {
-  display: none;
+.dropdownToggle:hover {
+  background: var(--mint);
 }
 
-.dropdown summary::after {
+.dropdownToggle::after {
   width: 7px;
   height: 7px;
   border-right: 1.5px solid currentColor;
   border-bottom: 1.5px solid currentColor;
   color: var(--teal);
   transform: rotate(45deg) translateY(-2px);
+  transition: transform 0.2s ease;
   content: "";
+}
+
+.dropdown[data-open="true"] .dropdownToggle::after {
+  transform: rotate(-135deg) translateY(-2px);
 }
 
 .dropdownLinks {
   position: absolute;
-  top: 100%;
+  top: calc(100% + 2px);
   right: 0;
+  z-index: 30;
   display: grid;
   width: max-content;
   max-width: 330px;
@@ -153,11 +173,25 @@
   border-radius: 12px;
   background: #fff;
   box-shadow: 0 18px 40px #071a3120;
+  animation: dropdownReveal 0.16s ease-out both;
+}
+
+@keyframes dropdownReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .dropdownLinks a {
   padding: 10px 12px;
+  border-radius: 8px;
   overflow-wrap: anywhere;
+  transition: background-color 0.16s ease, color 0.16s ease;
 }
 
 .dropdownLinks a:hover {
@@ -169,13 +203,7 @@
     width: min(480px, 54vw);
     max-width: none;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 8px;
-  }
-
-  .dropdownLinks[data-columns="true"] > a:first-child {
-    grid-column: 1 / -1;
-    border-bottom: 1px solid var(--line);
-    font-weight: 700;
+    gap: 4px 8px;
   }
 }
 
@@ -371,8 +399,9 @@
 
 .sectionGroups {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 24px 28px;
+  margin-top: 20px;
 }
 
 .sectionGroups h3 {
@@ -409,10 +438,12 @@
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 285px), 1fr));
   gap: clamp(18px, 2vw, 32px);
+  margin-top: 24px;
+  margin-bottom: var(--section-space);
 }
 
-.cards {
-  margin-top: 24px;
+.section .cards {
+  margin-bottom: 0;
 }
 
 .card {
@@ -473,11 +504,21 @@
   .feature { grid-template-columns: minmax(0, 1fr); }
   .feature[data-image-placement="portrait-left"] .featureFigure { grid-column: auto; grid-row: auto; }
   .feature[data-image-placement="portrait-left"] .featurePhoto { aspect-ratio: 6 / 5; }
+  .sectionGroups { grid-template-columns: minmax(0, 1fr); gap: 22px; }
   .hero { min-height: clamp(365px, 57svh, 510px); }
   .hero[data-compact="true"] { min-height: 290px; }
   .hero::before { background: linear-gradient(110deg, #091c34f4 0%, #091c34bc 100%); }
   .contact { align-items: flex-start; flex-direction: column; }
   .contact .actions { align-items: flex-start; }
+}
+
+.serviceCard {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  touch-action: manipulation;
+}
+
+.serviceCard:active {
+  transform: scale(0.985);
 }
 
 .serviceCard:hover h3 {
@@ -488,6 +529,7 @@
 
 .serviceCard:hover,
 .serviceCard:focus-visible {
+  transform: translateY(-2px);
   box-shadow: 0 12px 32px #142d5022;
 }
 
@@ -623,6 +665,10 @@
   border-radius: 18px;
 }
 
+.content > * + .contact {
+  margin-top: var(--section-space);
+}
+
 .contactDescription { max-width: 64ch; margin-top: 12px; line-height: 1.6; }
 
 .contact :global(.button-dark),
@@ -664,18 +710,50 @@
 
 .mobileNav a,
 .mobileNav summary {
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   min-height: 46px;
-  padding: 12px;
+  padding: 12px 14px;
   border-radius: 8px;
   font-size: 1rem;
   overflow-wrap: break-word;
+  touch-action: manipulation;
+  transition: background-color 0.16s ease, transform 0.12s ease;
 }
 
-.mobileNav summary { display: list-item; cursor: pointer; }
+.mobileNav summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.mobileNav summary::-webkit-details-marker {
+  display: none;
+}
+
+.mobileNav summary::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg) translateY(-2px);
+  transition: transform 0.2s ease;
+}
+
+.mobileServices[open] summary::after {
+  transform: rotate(-135deg) translateY(-2px);
+}
+
 .mobileNav a:hover,
 .mobileNav a[aria-current="page"],
 .mobileNav summary:hover { background: #edf3fb; }
+.mobileNav a:active,
+.mobileNav summary:active {
+  background: #dce8f8;
+  transform: scale(0.99);
+}
 .mobileNav a[aria-current="page"] { font-weight: 700; }
 .mobileServices { margin-top: 8px; border-top: 1px solid #dce5ec; padding-top: 8px; }
 .mobileServices a { padding-inline-start: 24px; }
@@ -781,17 +859,23 @@
 }
 
 .site[data-company="leaders-pinnacle"] .navigation > a:not(.headerContact),
-.site[data-company="leaders-pinnacle"] .dropdown summary {
+.site[data-company="leaders-pinnacle"] .dropdownTrigger a,
+.site[data-company="leaders-pinnacle"] .dropdownToggle {
   color: #d6deee;
   font-weight: 500;
 }
 
 .site[data-company="leaders-pinnacle"] .navigation > a:not(.headerContact):hover,
-.site[data-company="leaders-pinnacle"] .dropdown summary:hover,
+.site[data-company="leaders-pinnacle"] .dropdownTrigger a:hover,
+.site[data-company="leaders-pinnacle"] .dropdownTrigger a[aria-current="page"],
 .site[data-company="leaders-pinnacle"] .navigation > a[aria-current="page"] {
   color: #ffffff;
   text-decoration: underline;
   text-decoration-color: #c8a24a;
+}
+
+.site[data-company="leaders-pinnacle"] .dropdownToggle:hover {
+  background: rgba(200, 162, 74, 0.16);
 }
 
 .site[data-company="leaders-pinnacle"] .headerContact {
@@ -903,7 +987,7 @@
   max-width: 76ch;
 }
 
-@media (min-width: 480px) {
+@media (min-width: 640px) {
   .site[data-company="leaders-pinnacle"] :is([id="why-choose-us"], [id="global-presence"]) .sectionGroups {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }

@@ -24,9 +24,9 @@ export function BrandHeroCopy({ children }: { children: ReactNode }) {
   return (
     <motion.div
       className={styles.heroCopy}
-      initial={false}
-      animate={reduced === false ? { y: [8, 0] } : { y: 0 }}
-      transition={{ duration: 0.38, ease: "easeOut" }}
+      initial={reduced ? false : { opacity: 0, y: 18 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
     >
       {children}
     </motion.div>

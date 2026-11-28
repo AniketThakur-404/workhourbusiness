@@ -98,11 +98,16 @@
   background: #fff;
   color: var(--brand-ink, #052242);
   cursor: pointer;
-  transition: background-color .2s ease, color .2s ease, border-color .2s ease;
+  touch-action: manipulation;
+  transition: background-color .2s ease, color .2s ease, border-color .2s ease, transform .12s ease;
 }
 
 .pill:hover {
   border-color: var(--brand-accent, #1575d1);
+}
+
+.pill:active {
+  transform: scale(0.97);
 }
 
 .pillActive {
@@ -524,6 +529,11 @@
   .grid4,
   .quadGrid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .brief > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
   }
 }
 

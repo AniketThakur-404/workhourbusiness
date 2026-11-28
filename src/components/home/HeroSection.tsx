@@ -80,13 +80,6 @@ export default function HeroSection() {
 
       <div className="hero-overlay" aria-hidden="true" />
 
-      {/* Orbit Animation */}
-      <div className="hero-orbit" aria-hidden="true">
-        <i />
-        <i />
-        <i />
-      </div>
-
       <div className="hero-copy">
         <p className="eyebrow">Workhour Business</p>
         <h1>{slide.headline}</h1>

@@ -291,14 +291,6 @@
   font-size: clamp(16px, 1.4vw, 20px);
   line-height: 1.55;
 }
-.heroArt {
-  position: absolute;
-  z-index: 0;
-  inset: 10% 2% 10% auto;
-  width: min(36%, 540px);
-  pointer-events: none;
-}
-
 .bannerActions > :global(.button-light) {
   background: #fff;
   color: var(--navy);
@@ -760,10 +752,6 @@
 
 .site:is([data-company="employaa"], [data-company="inceptura"], [data-company="leaders-pinnacle"]) .contact :global(.text-link) {
   color: #fff;
-}
-
-@media (max-width: 1049px) {
-  .heroArt { display: none; }
 }
 
 @media (max-width: 420px) {

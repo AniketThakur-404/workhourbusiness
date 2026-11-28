@@ -41,7 +41,6 @@ export default function CompanyProfile({ slug }: { slug: CompanySlug }) {
         description={company.description}
         image={company.image}
         label={company.updatedProfile ? company.title : slug === "employaa" ? employaaCover.paragraphs[0] : catalog.tagline}
-        artwork
       >
         <Link className="button button-light" href={catalog.href}>Explore {catalog.label.toLowerCase()}</Link>
         <Link className={`text-link ${styles.bannerLink}`} href="/contact/">

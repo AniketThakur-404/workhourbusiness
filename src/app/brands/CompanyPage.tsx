@@ -8,6 +8,8 @@ import BrandHero from "./BrandHero";
 import CompanyFrame from "./CompanyFrame";
 import CompanySections from "./CompanySections";
 import ServiceCards from "./ServiceCards";
+import PresenceMap from "../global-presence/PresenceMap";
+import { IncepturaEmbeddedPartnerSection } from "./IncepturaHome";
 import {
   getCompanyCatalog,
   leadersExtraPages,
@@ -120,11 +122,7 @@ export function CompanyContact({ slug, standalone = false }: { slug: CompanySlug
         {updatedProfile && !standalone && <p className={styles.contactDescription}>{updatedProfile.contactDescription}</p>}
         {slug === "employaa" && <p className={styles.subtitle}>{employaaContact.title}</p>}
         <div className={styles.actions}>
-          {contact?.email && <a className="button button-dark" href={`mailto:${contact.email}`}>{contact.email}</a>}
-          {contact?.phone && <a className={contact.email ? "text-link" : "button button-dark"} href={contact.phone.href}>{contact.phone.label}</a>}
-          {!contact?.email && !contact?.phone && (
-            <a className="button button-dark" href={`${workhourUrl}/contact/`}>Contact Workhour Business</a>
-          )}
+          <a className="button button-dark" href={`${workhourUrl}/contact/?company=${encodeURIComponent(title)}`}>Contact Workhour Business ↗</a>
         </div>
         {slug === "employaa" && <p className={styles.websiteAddress}>Website<br />www.workhourbusiness.com/employaa</p>}
       </div>
@@ -152,6 +150,7 @@ function AboutContent({ slug, image }: { slug: CompanySlug; image: CompanyImage 
   return (
     <>
       <CompanySections sections={sections} />
+      {slug === "inceptura" && <IncepturaEmbeddedPartnerSection />}
       {!company.updatedProfile && original.length > 0 && (
         <details className={styles.companyBackground}>
           <summary>Company background</summary>
@@ -216,13 +215,10 @@ export default function CompanyPage({
         {page === "our-global-reach" && (
           <>
             <CompanySections sections={globalDetails} />
-            {slug === "leaders-pinnacle" ? <PlanningMarkets /> : slug === "thinkrunspace" ? (
+            {slug === "thinkrunspace" ? (
               <CompanySections sections={workspaceMarkets} />
             ) : (
-              <>
-                <p className={styles.scopeNote}>These group planning markets are indicative. Contact the company to discuss service availability in a specific location.</p>
-                <CompanySections sections={groupMarkets} />
-              </>
+              <PresenceMap />
             )}
           </>
         )}

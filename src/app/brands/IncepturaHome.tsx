@@ -12,6 +12,73 @@ import {
   incepturaTracks,
 } from "../businesses/inceptura-content";
 import styles from "./InteractiveBrand.module.css";
+import brandStyles from "./InteractiveBrand.module.css";
+
+export function IncepturaEmbeddedPartnerSection() {
+  return (
+    <section className={brandStyles.bandDark} id="vision-and-mission" style={{ marginBottom: "var(--section-space)" }}>
+      <div className={brandStyles.split12} style={{ marginBottom: "32px" }}>
+        <div>
+          <span className={brandStyles.eyebrow}>How We Work With You</span>
+          <h2 className={brandStyles.h2}>An Embedded Growth Partner—Not a Transactional Vendor</h2>
+          <p className={brandStyles.lead}>
+            Operating under a <strong>Mentorship Umbrella Model</strong>, we sit alongside founders inside strategic
+            discussions, anticipate bottlenecks early, and own execution follow-through.
+          </p>
+        </div>
+        <div className={brandStyles.grid2}>
+          <div className={brandStyles.card} style={{ background: "rgba(255,255,255,0.06)", borderColor: "rgba(255,255,255,0.14)", color: "#fff" }}>
+            <span className={brandStyles.badgeDark + " " + brandStyles.badge}>01</span>
+            <h3 className={brandStyles.cardTitle}>Single Point of Accountability</h3>
+            <p className={brandStyles.cardText} style={{ color: "rgba(255,255,255,0.78)" }}>
+              A Dedicated Relationship Lead orchestrates all seven pillars so you never chase multiple managers.
+            </p>
+          </div>
+          <div className={brandStyles.card} style={{ background: "rgba(255,255,255,0.06)", borderColor: "rgba(255,255,255,0.14)", color: "#fff" }}>
+            <span className={brandStyles.badgeDark + " " + brandStyles.badge}>02</span>
+            <h3 className={brandStyles.cardTitle}>Structured Execution Cadence</h3>
+            <p className={brandStyles.cardText} style={{ color: "rgba(255,255,255,0.78)" }}>
+              Regular checkpoints keep registration, hiring, events, and GTM milestones on schedule.
+            </p>
+          </div>
+          <div className={brandStyles.card} style={{ background: "rgba(255,255,255,0.06)", borderColor: "rgba(255,255,255,0.14)", color: "#fff" }}>
+            <span className={brandStyles.badgeDark + " " + brandStyles.badge}>03</span>
+            <h3 className={brandStyles.cardTitle}>Shared Planning &amp; Telemetry</h3>
+            <p className={brandStyles.cardText} style={{ color: "rgba(255,255,255,0.78)" }}>
+              Transparent progress tracking and live commercial KPIs give founders real-time visibility.
+            </p>
+          </div>
+          <div className={brandStyles.card} style={{ background: "rgba(255,255,255,0.06)", borderColor: "rgba(255,255,255,0.14)", color: "#fff" }}>
+            <span className={brandStyles.badgeDark + " " + brandStyles.badge}>04</span>
+            <h3 className={brandStyles.cardTitle}>Domain Specialist Network</h3>
+            <p className={brandStyles.cardText} style={{ color: "rgba(255,255,255,0.78)" }}>
+              Immediate access to legal, tax, cross-border expansion, and industry advisors backed by WorkHour Business.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div className={brandStyles.grid2}>
+        <div className={brandStyles.card} style={{ background: "rgba(10,77,140,0.45)", borderColor: "rgba(123,192,248,0.28)", color: "#fff" }}>
+          <span className={brandStyles.eyebrow}>Our Vision</span>
+          <h3 className={brandStyles.cardTitle}>No Promising Idea Should Fail From Execution Gaps</h3>
+          <p className={brandStyles.cardText} style={{ color: "rgba(255,255,255,0.84)" }}>
+            To be the most trusted growth enabler for startups and enterprises—guiding them from initial ideation through
+            execution, optimization, and global expansion.
+          </p>
+        </div>
+        <div className={brandStyles.card} style={{ background: "rgba(21,117,209,0.25)", borderColor: "rgba(123,192,248,0.28)", color: "#fff" }}>
+          <span className={brandStyles.eyebrow}>Our Mission</span>
+          <h3 className={brandStyles.cardTitle}>Accelerating Time-to-Market &amp; Enterprise Value</h3>
+          <p className={brandStyles.cardText} style={{ color: "rgba(255,255,255,0.84)" }}>
+            To integrate seamlessly into our partners&apos; journeys as a strategic and operational ally—delivering
+            end-to-end execution that compresses time-to-market and strengthens governance.
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+}
 
 const trackBasePillars: Record<string, string[]> = {
   "Ideation-to-Launch Suite": [
@@ -508,68 +575,6 @@ export default function IncepturaHome() {
         </div>
       </section>
 
-      {/* 5. Mentorship Umbrella Model + Vision, Mission & 5 Core Values */}
-      <section className={styles.bandDark} id="vision-and-mission">
-        <div className={styles.split12} style={{ marginBottom: "32px" }}>
-          <div>
-            <span className={styles.eyebrow}>How We Work With You</span>
-            <h2 className={styles.h2}>An Embedded Growth Partner—Not a Transactional Vendor</h2>
-            <p className={styles.lead}>
-              Operating under a <strong>Mentorship Umbrella Model</strong>, we sit alongside founders inside strategic
-              discussions, anticipate bottlenecks early, and own execution follow-through.
-            </p>
-          </div>
-          <div className={styles.grid2}>
-            <div className={styles.card} style={{ background: "rgba(255,255,255,0.06)", borderColor: "rgba(255,255,255,0.14)", color: "#fff" }}>
-              <span className={styles.badgeDark + " " + styles.badge}>01</span>
-              <h3 className={styles.cardTitle}>Single Point of Accountability</h3>
-              <p className={styles.cardText} style={{ color: "rgba(255,255,255,0.78)" }}>
-                A Dedicated Relationship Lead orchestrates all seven pillars so you never chase multiple managers.
-              </p>
-            </div>
-            <div className={styles.card} style={{ background: "rgba(255,255,255,0.06)", borderColor: "rgba(255,255,255,0.14)", color: "#fff" }}>
-              <span className={styles.badgeDark + " " + styles.badge}>02</span>
-              <h3 className={styles.cardTitle}>Structured Execution Cadence</h3>
-              <p className={styles.cardText} style={{ color: "rgba(255,255,255,0.78)" }}>
-                Regular checkpoints keep registration, hiring, events, and GTM milestones on schedule.
-              </p>
-            </div>
-            <div className={styles.card} style={{ background: "rgba(255,255,255,0.06)", borderColor: "rgba(255,255,255,0.14)", color: "#fff" }}>
-              <span className={styles.badgeDark + " " + styles.badge}>03</span>
-              <h3 className={styles.cardTitle}>Shared Planning &amp; Telemetry</h3>
-              <p className={styles.cardText} style={{ color: "rgba(255,255,255,0.78)" }}>
-                Transparent progress tracking and live commercial KPIs give founders real-time visibility.
-              </p>
-            </div>
-            <div className={styles.card} style={{ background: "rgba(255,255,255,0.06)", borderColor: "rgba(255,255,255,0.14)", color: "#fff" }}>
-              <span className={styles.badgeDark + " " + styles.badge}>04</span>
-              <h3 className={styles.cardTitle}>Domain Specialist Network</h3>
-              <p className={styles.cardText} style={{ color: "rgba(255,255,255,0.78)" }}>
-                Immediate access to legal, tax, cross-border expansion, and industry advisors backed by WorkHour Business.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div className={styles.grid2}>
-          <div className={styles.card} style={{ background: "rgba(10,77,140,0.45)", borderColor: "rgba(123,192,248,0.28)", color: "#fff" }}>
-            <span className={styles.eyebrow}>Our Vision</span>
-            <h3 className={styles.cardTitle}>No Promising Idea Should Fail From Execution Gaps</h3>
-            <p className={styles.cardText} style={{ color: "rgba(255,255,255,0.84)" }}>
-              To be the most trusted growth enabler for startups and enterprises—guiding them from initial ideation through
-              execution, optimization, and global expansion.
-            </p>
-          </div>
-          <div className={styles.card} style={{ background: "rgba(21,117,209,0.25)", borderColor: "rgba(123,192,248,0.28)", color: "#fff" }}>
-            <span className={styles.eyebrow}>Our Mission</span>
-            <h3 className={styles.cardTitle}>Accelerating Time-to-Market &amp; Enterprise Value</h3>
-            <p className={styles.cardText} style={{ color: "rgba(255,255,255,0.84)" }}>
-              To integrate seamlessly into our partners&apos; journeys as a strategic and operational ally—delivering
-              end-to-end execution that compresses time-to-market and strengthens governance.
-            </p>
-          </div>
-        </div>
-      </section>
     </div>
   );
 }

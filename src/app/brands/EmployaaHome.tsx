@@ -104,7 +104,7 @@ const talentPractices = [
       "Cross-Border Consultants",
     ],
     rubric: "Cross-border contract structuring, local statutory compliance, and seamless remote onboarding.",
-    href: "/services/global-remote-staffing/",
+    href: "/services/global-hiring/",
   },
 ] as const;
 
@@ -233,78 +233,55 @@ export default function EmployaaHome() {
 
       {/* 2. Specialized Hiring Practices Explorer */}
       <section className={styles.bandWhite} id="practices">
-        <div className={styles.head}>
-          <span className={styles.eyebrow}>Specialized Hiring Practices</span>
-          <h2 className={styles.h2}>Precision Search Across Tech, Leadership &amp; Scale</h2>
-          <p className={styles.lead}>
-            Select a hiring practice to inspect target roles, evaluation criteria, and open the full service guide.
-          </p>
+        <div className={styles.head} style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", flexWrap: "wrap", gap: "16px", maxWidth: "none" }}>
+          <div style={{ maxWidth: "680px" }}>
+            <span className={styles.eyebrow}>Specialized Hiring Practices</span>
+            <h2 className={styles.h2}>Precision Search Across Tech, Leadership &amp; Scale</h2>
+            <p className={styles.lead}>
+              Explore our five core hiring practices, target roles, and evaluation criteria.
+            </p>
+          </div>
+          <Link href="/services/" className={styles.secondaryBtn}>
+            View all services ↗
+          </Link>
         </div>
 
-        <div className={styles.split12}>
-          <div className={styles.tabList} role="group" aria-label="Employaa Hiring Practices">
-            {talentPractices.map((practice, idx) => {
-              const active = idx === practiceIdx;
-              return (
-                <button
-                  key={practice.id}
-                  type="button"
-                  onClick={() => setPracticeIdx(idx)}
-                  aria-pressed={practiceIdx === idx}
-                  className={`${styles.tabBtn} ${active ? styles.tabBtnActive : ""}`}
-                >
-                  <span style={{ display: "flex", alignItems: "center", gap: "12px" }}>
-                    <span className={styles.tabNum}>{practice.num}</span>
-                    <span className={styles.tabLabel}>{practice.title}</span>
+        <div className={styles.grid2}>
+          {talentPractices.map((practice) => (
+            <article key={practice.id} className={styles.card} style={{ justifyContent: "space-between" }}>
+              <div style={{ display: "grid", gap: "12px" }}>
+                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "10px" }}>
+                  <span className={styles.badge}>Practice {practice.num}</span>
+                </div>
+                <div>
+                  <h3 className={styles.cardTitle} style={{ fontSize: "21px", marginBottom: "6px" }}>
+                    {practice.title}
+                  </h3>
+                  <p style={{ fontSize: "14px", fontWeight: 600, color: "#0077C8", margin: 0, lineHeight: 1.45 }}>
+                    {practice.headline}
+                  </p>
+                </div>
+                <div className={styles.chips}>
+                  {practice.roles.map((role) => (
+                    <span key={role} className={styles.chip}>
+                      {role}
+                    </span>
+                  ))}
+                </div>
+                <div style={{ background: "#F2F8FD", borderRadius: "12px", padding: "12px 14px" }}>
+                  <span className={styles.eyebrow} style={{ margin: "0 0 4px", fontSize: "11px" }}>
+                    Evaluation &amp; Vetting Rubric
                   </span>
-                  <span aria-hidden="true">→</span>
-                </button>
-              );
-            })}
-          </div>
-
-          <div className={styles.detailPanel}>
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "10px" }}>
-              <span className={styles.badge}>Practice {activePractice.num} of 05</span>
-              <Link href="/services/" className={styles.eyebrow} style={{ margin: 0 }}>
-                View all 9 services ↗
-              </Link>
-            </div>
-            <div>
-              <h3 className={styles.h2} style={{ fontSize: "24px", marginBottom: "6px" }}>
-                {activePractice.title}
-              </h3>
-              <p style={{ fontSize: "15px", fontWeight: 600, color: "#0077C8", margin: 0 }}>
-                {activePractice.headline}
-              </p>
-            </div>
-            <div>
-              <p className={styles.eyebrow} style={{ marginBottom: "10px" }}>
-                Representative Roles Placed
-              </p>
-              <div className={styles.chips}>
-                {activePractice.roles.map((role) => (
-                  <span key={role} className={styles.chip}>
-                    {role}
-                  </span>
-                ))}
+                  <p className={styles.cardText} style={{ fontSize: "13.5px" }}>{practice.rubric}</p>
+                </div>
               </div>
-            </div>
-            <div className={styles.card} style={{ background: "#F2F8FD", boxShadow: "none" }}>
-              <span className={styles.eyebrow} style={{ margin: 0 }}>
-                Evaluation &amp; Vetting Rubric
-              </span>
-              <p className={styles.cardText}>{activePractice.rubric}</p>
-            </div>
-            <div className={styles.pillRow}>
-              <Link href={activePractice.href} className={styles.primaryBtn}>
-                Explore {activePractice.title} →
-              </Link>
-              <Link href="/contact/" className={styles.secondaryBtn}>
-                Request Candidate Profiles
-              </Link>
-            </div>
-          </div>
+              <div className={styles.pillRow} style={{ marginTop: "6px" }}>
+                <Link href={practice.href} className={styles.primaryBtn}>
+                  Explore {practice.title} →
+                </Link>
+              </div>
+            </article>
+          ))}
         </div>
       </section>
 

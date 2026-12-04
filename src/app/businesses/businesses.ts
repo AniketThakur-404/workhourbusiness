@@ -71,8 +71,8 @@ export const businesses: Record<CompanySlug, Business> = {
     title: "Employaa",
     description: employaaDescription,
     image: {
-      src: "/employaa/cover.webp",
-      alt: "Business planning workspace",
+      src: "/business-employaa.webp",
+      alt: "Professionals collaborating in a bright modern office",
     },
     supportImage: {
       src: "/employaa/office-building.webp",

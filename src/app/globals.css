@@ -228,6 +228,42 @@ html.lenis, html.lenis body {
   }
 }
 
+/* Compact, balanced typography & spacing for overview/guidance boxes */
+.page-next-step,
+.contact-guidance,
+.global-presence-content,
+.service-overview,
+.service-scope,
+.services-contact {
+  margin: clamp(24px, 3.5vw, 40px) 0 20px;
+  padding: clamp(20px, 3vw, 32px);
+  border-radius: 10px;
+}
+
+.page-next-step h2,
+.contact-guidance h2,
+.global-presence-content h2,
+.service-overview h2,
+.service-scope h2,
+.services-contact h2 {
+  font-size: clamp(24px, 2.8vw, 34px);
+  line-height: 1.15;
+  margin: 6px 0 12px;
+}
+
+.service-overview h3 {
+  font-size: clamp(19px, 2vw, 24px);
+  margin: 20px 0 8px;
+}
+
+.service-overview > p:not(.eyebrow),
+.service-scope > p:not(.eyebrow),
+.contact-guidance > p:not(.eyebrow),
+.global-presence-content > p:not(.eyebrow) {
+  font-size: 15px;
+  line-height: 1.65;
+}
+
 .businesses-page .PageBanner-module__C7wuVW__breadcrumb,
 .businesses-page .PageBanner-module__C7wuVW__banner .PageBanner-module__C7wuVW__eyebrow {
   font-size: 1rem;

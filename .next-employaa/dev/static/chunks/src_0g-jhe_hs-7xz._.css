@@ -1,7 +1,7 @@
 /* [project]/src/app/brands/CompanySite.module.css [app-client] (css) */
 .CompanySite-module__BDjiWG__site {
   --company-gutter: clamp(20px, 5vw, 80px);
-  --section-space: clamp(38px, 5vw, 72px);
+  --section-space: clamp(24px, 3vw, 40px);
   --body-ink: #374b5e;
   --link-ink: color-mix(in srgb, var(--teal) 68%, var(--navy));
   --panel-line: #dce5ec;
@@ -126,11 +126,12 @@
   display: flex;
 }
 
-.CompanySite-module__BDjiWG__navigation > a:not(.CompanySite-module__BDjiWG__headerContact), .CompanySite-module__BDjiWG__dropdown summary {
+.CompanySite-module__BDjiWG__navigation > a:not(.CompanySite-module__BDjiWG__headerContact), .CompanySite-module__BDjiWG__dropdownTrigger {
   padding-block: 12px;
+  transition: color .18s;
 }
 
-.CompanySite-module__BDjiWG__navigation > a:not(.CompanySite-module__BDjiWG__headerContact):hover, .CompanySite-module__BDjiWG__navigation > a[aria-current="page"], .CompanySite-module__BDjiWG__dropdown summary:hover, .CompanySite-module__BDjiWG__dropdownLinks a[aria-current="page"] {
+.CompanySite-module__BDjiWG__navigation > a:not(.CompanySite-module__BDjiWG__headerContact):hover, .CompanySite-module__BDjiWG__navigation > a[aria-current="page"], .CompanySite-module__BDjiWG__dropdownTrigger a:hover, .CompanySite-module__BDjiWG__dropdownTrigger a[aria-current="page"], .CompanySite-module__BDjiWG__dropdownLinks a[aria-current="page"] {
   color: var(--navy);
   text-decoration: underline;
   -webkit-text-decoration-color: var(--teal);
@@ -142,29 +143,47 @@
   position: relative;
 }
 
-.CompanySite-module__BDjiWG__dropdown summary {
-  cursor: pointer;
+.CompanySite-module__BDjiWG__dropdownTrigger {
   align-items: center;
-  gap: 10px;
-  list-style: none;
-  display: flex;
+  gap: 6px;
+  display: inline-flex;
 }
 
-.CompanySite-module__BDjiWG__dropdown summary::-webkit-details-marker {
-  display: none;
+.CompanySite-module__BDjiWG__dropdownToggle {
+  cursor: pointer;
+  background: none;
+  border: 0;
+  border-radius: 4px;
+  justify-content: center;
+  align-items: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  transition: background-color .18s, transform .18s;
+  display: inline-flex;
 }
 
-.CompanySite-module__BDjiWG__dropdown summary:after {
+.CompanySite-module__BDjiWG__dropdownToggle:hover {
+  background: var(--mint);
+}
+
+.CompanySite-module__BDjiWG__dropdownToggle:after {
   width: 7px;
   height: 7px;
   color: var(--teal);
   content: "";
   border-bottom: 1.5px solid;
   border-right: 1.5px solid;
+  transition: transform .2s;
   transform: rotate(45deg) translateY(-2px);
 }
 
+.CompanySite-module__BDjiWG__dropdown[data-open="true"] .CompanySite-module__BDjiWG__dropdownToggle:after {
+  transform: rotate(-135deg) translateY(-2px);
+}
+
 .CompanySite-module__BDjiWG__dropdownLinks {
+  z-index: 30;
   scrollbar-width: none;
   border: 1px solid var(--line);
   background: #fff;
@@ -173,17 +192,32 @@
   max-width: 330px;
   max-height: calc(100dvh - 90px);
   padding: 8px;
+  animation: .16s ease-out both CompanySite-module__BDjiWG__dropdownReveal;
   display: grid;
   position: absolute;
-  top: 100%;
+  top: calc(100% + 2px);
   right: 0;
   overflow-y: auto;
   box-shadow: 0 18px 40px #071a3120;
 }
 
+@keyframes CompanySite-module__BDjiWG__dropdownReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .CompanySite-module__BDjiWG__dropdownLinks a {
   overflow-wrap: anywhere;
+  border-radius: 8px;
   padding: 10px 12px;
+  transition: background-color .16s, color .16s;
 }
 
 .CompanySite-module__BDjiWG__dropdownLinks a:hover {
@@ -193,15 +227,9 @@
 @media (min-width: 1100px) {
   .CompanySite-module__BDjiWG__dropdownLinks[data-columns="true"] {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 8px;
+    gap: 4px 8px;
     width: min(480px, 54vw);
     max-width: none;
-  }
-
-  .CompanySite-module__BDjiWG__dropdownLinks[data-columns="true"] > a:first-child {
-    border-bottom: 1px solid var(--line);
-    grid-column: 1 / -1;
-    font-weight: 700;
   }
 }
 
@@ -261,8 +289,7 @@
 .CompanySite-module__BDjiWG__hero:before {
   content: "";
   z-index: -1;
-  background: linear-gradient(90deg, color-mix(in srgb, var(--navy) 96%, transparent) 0%, color-mix(in srgb, var(--navy) 88%, transparent) 42%, #091c3447 100%),
-    linear-gradient(0deg, #07182cb8, transparent 90%);
+  background: linear-gradient(90deg, #07182c9e 0%, #07182c40 48%, #0000 78%);
   position: absolute;
   inset: 0;
 }
@@ -304,14 +331,6 @@
   line-height: 1.55;
 }
 
-.CompanySite-module__BDjiWG__heroArt {
-  z-index: 0;
-  pointer-events: none;
-  width: min(36%, 540px);
-  position: absolute;
-  inset: 10% 2% 10% auto;
-}
-
 .CompanySite-module__BDjiWG__bannerActions > .button-light {
   color: var(--navy);
   background: #fff;
@@ -350,11 +369,11 @@
 
 .CompanySite-module__BDjiWG__section h2, .CompanySite-module__BDjiWG__contact h2 {
   color: var(--navy);
-  font: 400 clamp(30px, 4.2vw, 52px)/1.1 var(--serif);
-  letter-spacing: -.04em;
+  font: 400 clamp(24px, 2.8vw, 34px)/1.15 var(--serif);
+  letter-spacing: -.035em;
   text-wrap: pretty;
   overflow-wrap: break-word;
-  margin: 0 0 16px;
+  margin: 0 0 12px;
 }
 
 .CompanySite-module__BDjiWG__sectionCopy {
@@ -447,8 +466,9 @@
 }
 
 .CompanySite-module__BDjiWG__sectionGroups {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 24px 28px;
+  margin-top: 20px;
   display: grid;
 }
 
@@ -480,10 +500,15 @@
 }
 
 .CompanySite-module__BDjiWG__cards {
+  margin-top: 24px;
+  margin-bottom: var(--section-space);
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 285px), 1fr));
   gap: clamp(18px, 2vw, 32px);
-  margin-top: 24px;
   display: grid;
+}
+
+.CompanySite-module__BDjiWG__section .CompanySite-module__BDjiWG__cards {
+  margin-bottom: 0;
 }
 
 .CompanySite-module__BDjiWG__card {
@@ -599,6 +624,11 @@
     aspect-ratio: 6 / 5;
   }
 
+  .CompanySite-module__BDjiWG__sectionGroups {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+
   .CompanySite-module__BDjiWG__hero {
     min-height: clamp(365px, 57svh, 510px);
   }
@@ -608,7 +638,7 @@
   }
 
   .CompanySite-module__BDjiWG__hero:before {
-    background: linear-gradient(110deg, #091c34f4 0%, #091c34bc 100%);
+    background: linear-gradient(110deg, #07182c94 0%, #07182c33 100%);
   }
 
   .CompanySite-module__BDjiWG__contact {
@@ -621,6 +651,15 @@
   }
 }
 
+.CompanySite-module__BDjiWG__serviceCard {
+  touch-action: manipulation;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.CompanySite-module__BDjiWG__serviceCard:active {
+  transform: scale(.985);
+}
+
 .CompanySite-module__BDjiWG__serviceCard:hover h3 {
   text-decoration: underline;
   -webkit-text-decoration-color: var(--teal);
@@ -629,6 +668,7 @@
 }
 
 .CompanySite-module__BDjiWG__serviceCard:hover, .CompanySite-module__BDjiWG__serviceCard:focus-visible {
+  transform: translateY(-2px);
   box-shadow: 0 12px 32px #142d5022;
 }
 
@@ -779,6 +819,10 @@
   padding: clamp(32px, 5vw, 55px) clamp(24px, 5vw, 55px);
 }
 
+.CompanySite-module__BDjiWG__content > * + .CompanySite-module__BDjiWG__contact {
+  margin-top: var(--section-space);
+}
+
 .CompanySite-module__BDjiWG__contactDescription {
   max-width: 64ch;
   margin-top: 12px;
@@ -823,20 +867,48 @@
 
 .CompanySite-module__BDjiWG__mobileNav a, .CompanySite-module__BDjiWG__mobileNav summary {
   overflow-wrap: break-word;
+  touch-action: manipulation;
   border-radius: 8px;
+  justify-content: space-between;
+  align-items: center;
   min-height: 46px;
-  padding: 12px;
+  padding: 12px 14px;
   font-size: 1rem;
-  display: block;
+  transition: background-color .16s, transform .12s;
+  display: flex;
 }
 
 .CompanySite-module__BDjiWG__mobileNav summary {
   cursor: pointer;
-  display: list-item;
+  list-style: none;
+}
+
+.CompanySite-module__BDjiWG__mobileNav summary::-webkit-details-marker {
+  display: none;
+}
+
+.CompanySite-module__BDjiWG__mobileNav summary:after {
+  content: "";
+  border-bottom: 1.5px solid;
+  border-right: 1.5px solid;
+  flex-shrink: 0;
+  width: 7px;
+  height: 7px;
+  transition: transform .2s;
+  transform: rotate(45deg) translateY(-2px);
+}
+
+.CompanySite-module__BDjiWG__mobileServices[open] summary:after {
+  transform: rotate(-135deg) translateY(-2px);
 }
 
 .CompanySite-module__BDjiWG__mobileNav a:hover, .CompanySite-module__BDjiWG__mobileNav a[aria-current="page"], .CompanySite-module__BDjiWG__mobileNav summary:hover {
   background: #edf3fb;
+}
+
+.CompanySite-module__BDjiWG__mobileNav a:active, .CompanySite-module__BDjiWG__mobileNav summary:active {
+  background: #dce8f8;
+  transform: scale(.99);
 }
 
 .CompanySite-module__BDjiWG__mobileNav a[aria-current="page"] {
@@ -857,10 +929,8 @@
   color: #fff;
 }
 
-@media (max-width: 1049px) {
-  .CompanySite-module__BDjiWG__heroArt {
-    display: none;
-  }
+.CompanySite-module__BDjiWG__site:is([data-company="employaa"], [data-company="inceptura"], [data-company="leaders-pinnacle"]) .CompanySite-module__BDjiWG__contact :is(.CompanySite-module__BDjiWG__subtitle, .CompanySite-module__BDjiWG__websiteAddress, .CompanySite-module__BDjiWG__contactDescription) {
+  color: #ffffffd9;
 }
 
 @media (max-width: 420px) {
@@ -972,15 +1042,19 @@
   color: var(--gold2);
 }
 
-.CompanySite-module__BDjiWG__site[data-company="leaders-pinnacle"] .CompanySite-module__BDjiWG__navigation > a:not(.CompanySite-module__BDjiWG__headerContact), .CompanySite-module__BDjiWG__site[data-company="leaders-pinnacle"] .CompanySite-module__BDjiWG__dropdown summary {
+.CompanySite-module__BDjiWG__site[data-company="leaders-pinnacle"] .CompanySite-module__BDjiWG__navigation > a:not(.CompanySite-module__BDjiWG__headerContact), .CompanySite-module__BDjiWG__site[data-company="leaders-pinnacle"] .CompanySite-module__BDjiWG__dropdownTrigger a, .CompanySite-module__BDjiWG__site[data-company="leaders-pinnacle"] .CompanySite-module__BDjiWG__dropdownToggle {
   color: #d6deee;
   font-weight: 500;
 }
 
-.CompanySite-module__BDjiWG__site[data-company="leaders-pinnacle"] .CompanySite-module__BDjiWG__navigation > a:not(.CompanySite-module__BDjiWG__headerContact):hover, .CompanySite-module__BDjiWG__site[data-company="leaders-pinnacle"] .CompanySite-module__BDjiWG__dropdown summary:hover, .CompanySite-module__BDjiWG__site[data-company="leaders-pinnacle"] .CompanySite-module__BDjiWG__navigation > a[aria-current="page"] {
+.CompanySite-module__BDjiWG__site[data-company="leaders-pinnacle"] .CompanySite-module__BDjiWG__navigation > a:not(.CompanySite-module__BDjiWG__headerContact):hover, .CompanySite-module__BDjiWG__site[data-company="leaders-pinnacle"] .CompanySite-module__BDjiWG__dropdownTrigger a:hover, .CompanySite-module__BDjiWG__site[data-company="leaders-pinnacle"] .CompanySite-module__BDjiWG__dropdownTrigger a[aria-current="page"], .CompanySite-module__BDjiWG__site[data-company="leaders-pinnacle"] .CompanySite-module__BDjiWG__navigation > a[aria-current="page"] {
   color: #fff;
   -webkit-text-decoration: underline #c8a24a;
   text-decoration: underline #c8a24a;
+}
+
+.CompanySite-module__BDjiWG__site[data-company="leaders-pinnacle"] .CompanySite-module__BDjiWG__dropdownToggle:hover {
+  background: #c8a24a29;
 }
 
 .CompanySite-module__BDjiWG__site[data-company="leaders-pinnacle"] .CompanySite-module__BDjiWG__headerContact {
@@ -1091,7 +1165,7 @@
   max-width: 76ch;
 }
 
-@media (min-width: 480px) {
+@media (min-width: 640px) {
   .CompanySite-module__BDjiWG__site[data-company="leaders-pinnacle"] :is([id="why-choose-us"], [id="global-presence"]) .CompanySite-module__BDjiWG__sectionGroups {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }

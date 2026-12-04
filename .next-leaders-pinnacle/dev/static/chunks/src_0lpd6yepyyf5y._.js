@@ -3,70 +3,44 @@
 "use strict";
 
 __turbopack_context__.s([
-    "BrandHeroArt",
-    ()=>BrandHeroArt,
     "BrandHeroCopy",
     ()=>BrandHeroCopy
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$shared$2f$lib$2f$app$2d$dynamic$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/shared/lib/app-dynamic.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$render$2f$components$2f$motion$2f$proxy$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/framer-motion/dist/es/render/components/motion/proxy.mjs [app-client] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$utils$2f$use$2d$in$2d$view$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/framer-motion/dist/es/utils/use-in-view.mjs [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$utils$2f$reduced$2d$motion$2f$use$2d$reduced$2d$motion$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/framer-motion/dist/es/utils/reduced-motion/use-reduced-motion.mjs [app-client] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/src/app/brands/CompanySite.module.css [app-client] (css module)");
 ;
-;
-var _s = __turbopack_context__.k.signature(), _s1 = __turbopack_context__.k.signature();
+var _s = __turbopack_context__.k.signature();
 "use client";
 ;
 ;
-;
-;
-const Scene = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$shared$2f$lib$2f$app$2d$dynamic$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"])(()=>__turbopack_context__.A("[project]/src/app/brands/BrandHeroScene.tsx [app-client] (ecmascript, next/dynamic entry, async loader)"), {
-    loadableGenerated: {
-        modules: [
-            "[project]/src/app/brands/BrandHeroScene.tsx [app-client] (ecmascript, next/dynamic entry)"
-        ]
-    },
-    ssr: false
-});
-_c = Scene;
-class SceneFallback extends __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Component"] {
-    state = {
-        failed: false
-    };
-    static getDerivedStateFromError() {
-        return {
-            failed: true
-        };
-    }
-    render() {
-        return this.state.failed ? null : this.props.children;
-    }
-}
 function BrandHeroCopy({ children }) {
     _s();
     const reduced = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$utils$2f$reduced$2d$motion$2f$use$2d$reduced$2d$motion$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useReducedMotion"])();
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$render$2f$components$2f$motion$2f$proxy$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["motion"].div, {
         className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].heroCopy,
-        initial: false,
-        animate: reduced === false ? {
-            y: [
-                8,
-                0
-            ]
-        } : {
+        initial: reduced ? false : {
+            opacity: 0,
+            y: 18
+        },
+        animate: {
+            opacity: 1,
             y: 0
         },
         transition: {
-            duration: 0.38,
-            ease: "easeOut"
+            duration: 0.55,
+            ease: [
+                0.22,
+                1,
+                0.36,
+                1
+            ]
         },
         children: children
     }, void 0, false, {
         fileName: "[project]/src/app/brands/BrandHeroMotion.tsx",
-        lineNumber: 25,
+        lineNumber: 10,
         columnNumber: 5
     }, this);
 }
@@ -75,56 +49,9 @@ _s(BrandHeroCopy, "/JSVQSdN2dVjcj5yyuX/KnOybKE=", false, function() {
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$utils$2f$reduced$2d$motion$2f$use$2d$reduced$2d$motion$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useReducedMotion"]
     ];
 });
-_c1 = BrandHeroCopy;
-function BrandHeroArt() {
-    _s1();
-    const view = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
-    const inView = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$utils$2f$use$2d$in$2d$view$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useInView"])(view);
-    const [enabled, setEnabled] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
-    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
-        "BrandHeroArt.useEffect": ()=>{
-            const media = window.matchMedia("(min-width: 1050px) and (prefers-reduced-motion: no-preference) and (pointer: fine)");
-            const update = {
-                "BrandHeroArt.useEffect.update": ()=>setEnabled(media.matches)
-            }["BrandHeroArt.useEffect.update"];
-            update();
-            media.addEventListener("change", update);
-            return ({
-                "BrandHeroArt.useEffect": ()=>media.removeEventListener("change", update)
-            })["BrandHeroArt.useEffect"];
-        }
-    }["BrandHeroArt.useEffect"], []);
-    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].heroArt,
-        ref: view,
-        "aria-hidden": "true",
-        children: enabled && inView && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(SceneFallback, {
-            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Scene, {}, void 0, false, {
-                fileName: "[project]/src/app/brands/BrandHeroMotion.tsx",
-                lineNumber: 51,
-                columnNumber: 44
-            }, this)
-        }, void 0, false, {
-            fileName: "[project]/src/app/brands/BrandHeroMotion.tsx",
-            lineNumber: 51,
-            columnNumber: 29
-        }, this)
-    }, void 0, false, {
-        fileName: "[project]/src/app/brands/BrandHeroMotion.tsx",
-        lineNumber: 50,
-        columnNumber: 5
-    }, this);
-}
-_s1(BrandHeroArt, "IsoXiqilsLXz0xHdT9Mc6Um3AMY=", false, function() {
-    return [
-        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$utils$2f$use$2d$in$2d$view$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useInView"]
-    ];
-});
-_c2 = BrandHeroArt;
-var _c, _c1, _c2;
-__turbopack_context__.k.register(_c, "Scene");
-__turbopack_context__.k.register(_c1, "BrandHeroCopy");
-__turbopack_context__.k.register(_c2, "BrandHeroArt");
+_c = BrandHeroCopy;
+var _c;
+__turbopack_context__.k.register(_c, "BrandHeroCopy");
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
     __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
 }
@@ -157,19 +84,88 @@ function BrandMain({ children }) {
             const media = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].matchMedia();
             media.add("(prefers-reduced-motion: no-preference)", {
                 "BrandMain.useGSAP": ()=>{
-                    for (const heading of scope.current?.querySelectorAll("section h2") ?? []){
-                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].from(heading, {
-                            y: 14,
-                            duration: 0.45,
-                            ease: "power2.out",
-                            clearProps: "transform",
-                            scrollTrigger: {
-                                trigger: heading,
-                                start: "top 92%",
-                                once: true
+                    const root = scope.current;
+                    if (!root) return;
+                    const sections = root.querySelectorAll("section");
+                    sections.forEach({
+                        "BrandMain.useGSAP": (section)=>{
+                            const rect = section.getBoundingClientRect();
+                            const alreadyVisible = rect.top < window.innerHeight * 0.92;
+                            const headings = section.querySelectorAll("h2, h3");
+                            const copy = section.querySelectorAll("p, .eyebrow");
+                            const items = section.querySelectorAll("li, dl > div, article");
+                            if (alreadyVisible) {
+                                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].from(section, {
+                                    opacity: 0,
+                                    y: 18,
+                                    duration: 0.5,
+                                    ease: "power2.out",
+                                    clearProps: "opacity,transform"
+                                });
+                                return;
                             }
-                        });
-                    }
+                            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].from(section, {
+                                opacity: 0,
+                                y: 24,
+                                duration: 0.6,
+                                ease: "power3.out",
+                                clearProps: "opacity,transform",
+                                scrollTrigger: {
+                                    trigger: section,
+                                    start: "top 90%",
+                                    once: true
+                                }
+                            });
+                            if (headings.length) {
+                                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].from(headings, {
+                                    opacity: 0,
+                                    y: 14,
+                                    duration: 0.5,
+                                    stagger: 0.06,
+                                    ease: "power2.out",
+                                    clearProps: "opacity,transform",
+                                    scrollTrigger: {
+                                        trigger: section,
+                                        start: "top 88%",
+                                        once: true
+                                    }
+                                });
+                            }
+                            if (copy.length) {
+                                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].from(copy, {
+                                    opacity: 0,
+                                    y: 12,
+                                    duration: 0.5,
+                                    stagger: 0.04,
+                                    delay: 0.06,
+                                    ease: "power2.out",
+                                    clearProps: "opacity,transform",
+                                    scrollTrigger: {
+                                        trigger: section,
+                                        start: "top 88%",
+                                        once: true
+                                    }
+                                });
+                            }
+                            if (items.length) {
+                                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].from(items, {
+                                    opacity: 0,
+                                    y: 14,
+                                    duration: 0.45,
+                                    stagger: 0.04,
+                                    delay: 0.08,
+                                    ease: "power2.out",
+                                    clearProps: "opacity,transform",
+                                    scrollTrigger: {
+                                        trigger: section,
+                                        start: "top 88%",
+                                        once: true
+                                    }
+                                });
+                            }
+                        }
+                    }["BrandMain.useGSAP"]);
+                    __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$ScrollTrigger$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["ScrollTrigger"].refresh();
                 }
             }["BrandMain.useGSAP"]);
             return ({
@@ -186,7 +182,7 @@ function BrandMain({ children }) {
         children: children
     }, void 0, false, {
         fileName: "[project]/src/app/brands/BrandMain.tsx",
-        lineNumber: 29,
+        lineNumber: 92,
         columnNumber: 10
     }, this);
 }
@@ -226,7 +222,9 @@ var _s = __turbopack_context__.k.signature();
 function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, sectionLinks }) {
     _s();
     const [mobileOpen, setMobileOpen] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
-    const catalogMenu = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const [dropdownOpen, setDropdownOpen] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
+    const dropdownRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const closeTimer = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
     const primary = [
         {
             href: "/",
@@ -241,11 +239,30 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
         href: "/contact/",
         label: slug === "leaders-pinnacle" ? "Plan an event" : "Contact us"
     };
+    function clearCloseTimer() {
+        if (closeTimer.current) {
+            clearTimeout(closeTimer.current);
+            closeTimer.current = null;
+        }
+    }
+    function openDropdown() {
+        clearCloseTimer();
+        setDropdownOpen(true);
+    }
+    function scheduleCloseDropdown() {
+        clearCloseTimer();
+        closeTimer.current = setTimeout(()=>{
+            setDropdownOpen(false);
+        }, 140);
+    }
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
         "BrandNavigation.useEffect": ()=>{
             function closeCatalog(event) {
-                const menu = catalogMenu.current;
-                if (menu && event.target instanceof Node && !menu.contains(event.target)) menu.open = false;
+                const menu = dropdownRef.current;
+                if (menu && event.target instanceof Node && !menu.contains(event.target)) {
+                    clearCloseTimer();
+                    setDropdownOpen(false);
+                }
             }
             const desktop = window.matchMedia("(min-width: 1100px)");
             const closeSheet = {
@@ -257,6 +274,7 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
             desktop.addEventListener("change", closeSheet);
             return ({
                 "BrandNavigation.useEffect": ()=>{
+                    clearCloseTimer();
                     document.removeEventListener("pointerdown", closeCatalog);
                     desktop.removeEventListener("change", closeSheet);
                 }
@@ -278,12 +296,12 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
                         name: name
                     }, void 0, false, {
                         fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                        lineNumber: 53,
+                        lineNumber: 78,
                         columnNumber: 11
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                    lineNumber: 52,
+                    lineNumber: 77,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
@@ -296,66 +314,88 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
                                 children: label
                             }, href, false, {
                                 fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                lineNumber: 56,
+                                lineNumber: 81,
                                 columnNumber: 45
                             }, this)),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("details", {
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dropdown,
-                            ref: catalogMenu,
+                            ref: dropdownRef,
+                            "data-open": dropdownOpen,
+                            onPointerEnter: (event)=>{
+                                if (event.pointerType === "mouse") openDropdown();
+                            },
+                            onPointerLeave: (event)=>{
+                                if (event.pointerType === "mouse") scheduleCloseDropdown();
+                            },
                             onKeyDown: (event)=>{
-                                if (event.key !== "Escape" || !event.currentTarget.open) return;
-                                event.currentTarget.open = false;
-                                event.currentTarget.querySelector("summary")?.focus();
+                                if (event.key !== "Escape" || !dropdownOpen) return;
+                                setDropdownOpen(false);
+                                dropdownRef.current?.querySelector("a")?.focus();
+                            },
+                            onBlur: (event)=>{
+                                if (!event.currentTarget.contains(event.relatedTarget)) {
+                                    setDropdownOpen(false);
+                                }
                             },
                             children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("summary", {
-                                    children: catalog.label
-                                }, void 0, false, {
-                                    fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                    lineNumber: 62,
-                                    columnNumber: 13
-                                }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dropdownLinks,
-                                    "data-columns": serviceLinks.length > 6,
+                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dropdownTrigger,
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                                             href: catalog.href,
                                             "aria-current": current(catalog.href),
                                             onClick: ()=>{
-                                                if (catalogMenu.current) catalogMenu.current.open = false;
+                                                clearCloseTimer();
+                                                setDropdownOpen(false);
                                             },
-                                            children: [
-                                                "All ",
-                                                catalog.label.toLowerCase()
-                                            ]
-                                        }, void 0, true, {
+                                            children: catalog.label
+                                        }, void 0, false, {
                                             fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                            lineNumber: 64,
+                                            lineNumber: 104,
                                             columnNumber: 15
                                         }, this),
-                                        serviceLinks.map(({ href, label })=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                                href: href,
-                                                "aria-current": current(href),
-                                                onClick: ()=>{
-                                                    if (catalogMenu.current) catalogMenu.current.open = false;
-                                                },
-                                                children: label
-                                            }, href, false, {
-                                                fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                                lineNumber: 68,
-                                                columnNumber: 17
-                                            }, this))
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                            type: "button",
+                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dropdownToggle,
+                                            "aria-label": `Toggle ${catalog.label} menu`,
+                                            "aria-expanded": dropdownOpen,
+                                            onClick: ()=>setDropdownOpen((open)=>!open)
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/app/brands/BrandNavigation.tsx",
+                                            lineNumber: 114,
+                                            columnNumber: 15
+                                        }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                    lineNumber: 63,
+                                    lineNumber: 103,
                                     columnNumber: 13
+                                }, this),
+                                dropdownOpen && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dropdownLinks,
+                                    "data-columns": serviceLinks.length > 6,
+                                    children: serviceLinks.map(({ href, label })=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                            href: href,
+                                            "aria-current": current(href),
+                                            onClick: ()=>{
+                                                clearCloseTimer();
+                                                setDropdownOpen(false);
+                                            },
+                                            children: label
+                                        }, href, false, {
+                                            fileName: "[project]/src/app/brands/BrandNavigation.tsx",
+                                            lineNumber: 125,
+                                            columnNumber: 19
+                                        }, this))
+                                }, void 0, false, {
+                                    fileName: "[project]/src/app/brands/BrandNavigation.tsx",
+                                    lineNumber: 123,
+                                    columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                            lineNumber: 57,
+                            lineNumber: 82,
                             columnNumber: 11
                         }, this),
                         sectionLinks.map(({ href, label })=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -364,7 +404,7 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
                                 children: label
                             }, href, false, {
                                 fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                lineNumber: 72,
+                                lineNumber: 140,
                                 columnNumber: 50
                             }, this)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -374,13 +414,13 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
                             children: contact.label
                         }, void 0, false, {
                             fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                            lineNumber: 73,
+                            lineNumber: 141,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                    lineNumber: 55,
+                    lineNumber: 80,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$sheet$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Sheet"], {
@@ -393,7 +433,7 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
                             children: "Menu"
                         }, void 0, false, {
                             fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                            lineNumber: 77,
+                            lineNumber: 145,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$sheet$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["SheetContent"], {
@@ -406,7 +446,7 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
                                     children: name
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                    lineNumber: 79,
+                                    lineNumber: 147,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
@@ -426,12 +466,12 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
                                                     children: label
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                                    lineNumber: 82,
+                                                    lineNumber: 150,
                                                     columnNumber: 48
                                                 }, this)
                                             }, href, false, {
                                                 fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                                lineNumber: 82,
+                                                lineNumber: 150,
                                                 columnNumber: 17
                                             }, this)),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("details", {
@@ -445,7 +485,7 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                                    lineNumber: 85,
+                                                    lineNumber: 153,
                                                     columnNumber: 17
                                                 }, this),
                                                 serviceLinks.map(({ href, label })=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$sheet$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["SheetClose"], {
@@ -456,51 +496,51 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
                                                             children: label
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                                            lineNumber: 87,
+                                                            lineNumber: 155,
                                                             columnNumber: 50
                                                         }, this)
                                                     }, href, false, {
                                                         fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                                        lineNumber: 87,
+                                                        lineNumber: 155,
                                                         columnNumber: 19
                                                     }, this))
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                            lineNumber: 84,
+                                            lineNumber: 152,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                    lineNumber: 80,
+                                    lineNumber: 148,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                            lineNumber: 78,
+                            lineNumber: 146,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                    lineNumber: 76,
+                    lineNumber: 144,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-            lineNumber: 51,
+            lineNumber: 76,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-        lineNumber: 50,
+        lineNumber: 75,
         columnNumber: 5
     }, this);
 }
-_s(BrandNavigation, "/psPgYirW3M534YwYvEK7m2xCFc=");
+_s(BrandNavigation, "BN0P+kzOL0tpf1LlA/d+mMkxLGo=");
 _c = BrandNavigation;
 var _c;
 __turbopack_context__.k.register(_c, "BrandNavigation");
@@ -524,6 +564,9 @@ __turbopack_context__.v({
   "content": "CompanySite-module__BDjiWG__content",
   "dropdown": "CompanySite-module__BDjiWG__dropdown",
   "dropdownLinks": "CompanySite-module__BDjiWG__dropdownLinks",
+  "dropdownReveal": "CompanySite-module__BDjiWG__dropdownReveal",
+  "dropdownToggle": "CompanySite-module__BDjiWG__dropdownToggle",
+  "dropdownTrigger": "CompanySite-module__BDjiWG__dropdownTrigger",
   "feature": "CompanySite-module__BDjiWG__feature",
   "featureFigure": "CompanySite-module__BDjiWG__featureFigure",
   "featurePhoto": "CompanySite-module__BDjiWG__featurePhoto",
@@ -533,7 +576,6 @@ __turbopack_context__.v({
   "headerContact": "CompanySite-module__BDjiWG__headerContact",
   "headerInner": "CompanySite-module__BDjiWG__headerInner",
   "hero": "CompanySite-module__BDjiWG__hero",
-  "heroArt": "CompanySite-module__BDjiWG__heroArt",
   "heroCopy": "CompanySite-module__BDjiWG__heroCopy",
   "logo": "CompanySite-module__BDjiWG__logo",
   "mark": "CompanySite-module__BDjiWG__mark",
@@ -582,7 +624,7 @@ function CompanyWordmark({ slug, name }) {
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
                 className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].mark,
-                src: `/company-logos/marks/${slug}.webp`,
+                src: `/company-logos/marks/${slug}.png`,
                 width: 72,
                 height: 72,
                 alt: ""
@@ -726,7 +768,7 @@ const talentPractices = [
             "Cross-Border Consultants"
         ],
         rubric: "Cross-border contract structuring, local statutory compliance, and seamless remote onboarding.",
-        href: "/services/global-remote-staffing/"
+        href: "/services/global-hiring/"
     }
 ];
 const pipelineSteps = [
@@ -951,29 +993,57 @@ function EmployaaHome() {
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].head,
+                        style: {
+                            display: "flex",
+                            justifyContent: "space-between",
+                            alignItems: "flex-end",
+                            flexWrap: "wrap",
+                            gap: "16px",
+                            maxWidth: "none"
+                        },
                         children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].eyebrow,
-                                children: "Specialized Hiring Practices"
-                            }, void 0, false, {
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                style: {
+                                    maxWidth: "680px"
+                                },
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].eyebrow,
+                                        children: "Specialized Hiring Practices"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/app/brands/EmployaaHome.tsx",
+                                        lineNumber: 238,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].h2,
+                                        children: "Precision Search Across Tech, Leadership & Scale"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/app/brands/EmployaaHome.tsx",
+                                        lineNumber: 239,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].lead,
+                                        children: "Explore our five core hiring practices, target roles, and evaluation criteria."
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/app/brands/EmployaaHome.tsx",
+                                        lineNumber: 240,
+                                        columnNumber: 13
+                                    }, this)
+                                ]
+                            }, void 0, true, {
                                 fileName: "[project]/src/app/brands/EmployaaHome.tsx",
                                 lineNumber: 237,
                                 columnNumber: 11
                             }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].h2,
-                                children: "Precision Search Across Tech, Leadership & Scale"
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                href: "/services/",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].secondaryBtn,
+                                children: "View all services ↗"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                lineNumber: 238,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].lead,
-                                children: "Select a hiring practice to inspect target roles, evaluation criteria, and open the full service guide."
-                            }, void 0, false, {
-                                fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                lineNumber: 239,
+                                lineNumber: 244,
                                 columnNumber: 11
                             }, this)
                         ]
@@ -983,251 +1053,165 @@ function EmployaaHome() {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].split12,
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].tabList,
-                                role: "group",
-                                "aria-label": "Employaa Hiring Practices",
-                                children: talentPractices.map((practice, idx)=>{
-                                    const active = idx === practiceIdx;
-                                    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                        type: "button",
-                                        onClick: ()=>setPracticeIdx(idx),
-                                        "aria-pressed": practiceIdx === idx,
-                                        className: `${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].tabBtn} ${active ? __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].tabBtnActive : ""}`,
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].grid2,
+                        children: talentPractices.map((practice)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("article", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].card,
+                                style: {
+                                    justifyContent: "space-between"
+                                },
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        style: {
+                                            display: "grid",
+                                            gap: "12px"
+                                        },
                                         children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 style: {
                                                     display: "flex",
                                                     alignItems: "center",
-                                                    gap: "12px"
+                                                    justifyContent: "space-between",
+                                                    gap: "10px"
                                                 },
+                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].badge,
+                                                    children: [
+                                                        "Practice ",
+                                                        practice.num
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "[project]/src/app/brands/EmployaaHome.tsx",
+                                                    lineNumber: 254,
+                                                    columnNumber: 19
+                                                }, this)
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/app/brands/EmployaaHome.tsx",
+                                                lineNumber: 253,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 children: [
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].tabNum,
-                                                        children: practice.num
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                        lineNumber: 257,
-                                                        columnNumber: 21
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].tabLabel,
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardTitle,
+                                                        style: {
+                                                            fontSize: "21px",
+                                                            marginBottom: "6px"
+                                                        },
                                                         children: practice.title
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                        lineNumber: 258,
-                                                        columnNumber: 21
+                                                        lineNumber: 257,
+                                                        columnNumber: 19
+                                                    }, this),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                        style: {
+                                                            fontSize: "14px",
+                                                            fontWeight: 600,
+                                                            color: "#0077C8",
+                                                            margin: 0,
+                                                            lineHeight: 1.45
+                                                        },
+                                                        children: practice.headline
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/app/brands/EmployaaHome.tsx",
+                                                        lineNumber: 260,
+                                                        columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/brands/EmployaaHome.tsx",
                                                 lineNumber: 256,
-                                                columnNumber: 19
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                "aria-hidden": "true",
-                                                children: "→"
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                lineNumber: 260,
-                                                columnNumber: 19
-                                            }, this)
-                                        ]
-                                    }, practice.id, true, {
-                                        fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                        lineNumber: 249,
-                                        columnNumber: 17
-                                    }, this);
-                                })
-                            }, void 0, false, {
-                                fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                lineNumber: 245,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].detailPanel,
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        style: {
-                                            display: "flex",
-                                            justifyContent: "space-between",
-                                            alignItems: "center",
-                                            flexWrap: "wrap",
-                                            gap: "10px"
-                                        },
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].badge,
-                                                children: [
-                                                    "Practice ",
-                                                    activePractice.num,
-                                                    " of 05"
-                                                ]
-                                            }, void 0, true, {
-                                                fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                lineNumber: 268,
-                                                columnNumber: 15
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                                href: "/services/",
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].eyebrow,
-                                                style: {
-                                                    margin: 0
-                                                },
-                                                children: "View all 9 services ↗"
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                lineNumber: 269,
-                                                columnNumber: 15
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                        lineNumber: 267,
-                                        columnNumber: 13
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].h2,
-                                                style: {
-                                                    fontSize: "24px",
-                                                    marginBottom: "6px"
-                                                },
-                                                children: activePractice.title
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                lineNumber: 274,
-                                                columnNumber: 15
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                style: {
-                                                    fontSize: "15px",
-                                                    fontWeight: 600,
-                                                    color: "#0077C8",
-                                                    margin: 0
-                                                },
-                                                children: activePractice.headline
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                lineNumber: 277,
-                                                columnNumber: 15
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                        lineNumber: 273,
-                                        columnNumber: 13
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].eyebrow,
-                                                style: {
-                                                    marginBottom: "10px"
-                                                },
-                                                children: "Representative Roles Placed"
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                lineNumber: 282,
-                                                columnNumber: 15
+                                                columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].chips,
-                                                children: activePractice.roles.map((role)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                children: practice.roles.map((role)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                         className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].chip,
                                                         children: role
                                                     }, role, false, {
                                                         fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                        lineNumber: 287,
-                                                        columnNumber: 19
+                                                        lineNumber: 266,
+                                                        columnNumber: 21
                                                     }, this))
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                lineNumber: 285,
-                                                columnNumber: 15
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                        lineNumber: 281,
-                                        columnNumber: 13
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].card,
-                                        style: {
-                                            background: "#F2F8FD",
-                                            boxShadow: "none"
-                                        },
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].eyebrow,
-                                                style: {
-                                                    margin: 0
-                                                },
-                                                children: "Evaluation & Vetting Rubric"
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                lineNumber: 294,
-                                                columnNumber: 15
+                                                lineNumber: 264,
+                                                columnNumber: 17
                                             }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardText,
-                                                children: activePractice.rubric
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                lineNumber: 297,
-                                                columnNumber: 15
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                        lineNumber: 293,
-                                        columnNumber: 13
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].pillRow,
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                                href: activePractice.href,
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].primaryBtn,
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                style: {
+                                                    background: "#F2F8FD",
+                                                    borderRadius: "12px",
+                                                    padding: "12px 14px"
+                                                },
                                                 children: [
-                                                    "Explore ",
-                                                    activePractice.title,
-                                                    " →"
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].eyebrow,
+                                                        style: {
+                                                            margin: "0 0 4px",
+                                                            fontSize: "11px"
+                                                        },
+                                                        children: "Evaluation & Vetting Rubric"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/app/brands/EmployaaHome.tsx",
+                                                        lineNumber: 272,
+                                                        columnNumber: 19
+                                                    }, this),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardText,
+                                                        style: {
+                                                            fontSize: "13.5px"
+                                                        },
+                                                        children: practice.rubric
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/app/brands/EmployaaHome.tsx",
+                                                        lineNumber: 275,
+                                                        columnNumber: 19
+                                                    }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                lineNumber: 300,
-                                                columnNumber: 15
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                                href: "/contact/",
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].secondaryBtn,
-                                                children: "Request Candidate Profiles"
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                lineNumber: 303,
-                                                columnNumber: 15
+                                                lineNumber: 271,
+                                                columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                        lineNumber: 299,
-                                        columnNumber: 13
+                                        lineNumber: 252,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].pillRow,
+                                        style: {
+                                            marginTop: "6px"
+                                        },
+                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                            href: practice.href,
+                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$InteractiveBrand$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].primaryBtn,
+                                            children: [
+                                                "Explore ",
+                                                practice.title,
+                                                " →"
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/src/app/brands/EmployaaHome.tsx",
+                                            lineNumber: 279,
+                                            columnNumber: 17
+                                        }, this)
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/app/brands/EmployaaHome.tsx",
+                                        lineNumber: 278,
+                                        columnNumber: 15
                                     }, this)
                                 ]
-                            }, void 0, true, {
+                            }, practice.id, true, {
                                 fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                lineNumber: 266,
-                                columnNumber: 11
-                            }, this)
-                        ]
-                    }, void 0, true, {
+                                lineNumber: 251,
+                                columnNumber: 13
+                            }, this))
+                    }, void 0, false, {
                         fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                        lineNumber: 244,
+                        lineNumber: 249,
                         columnNumber: 9
                     }, this)
                 ]
@@ -1254,7 +1238,7 @@ function EmployaaHome() {
                                 children: "Structured, Tech-Enabled Delivery"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                lineNumber: 314,
+                                lineNumber: 291,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -1262,7 +1246,7 @@ function EmployaaHome() {
                                 children: "How Employaa Delivers High-Signal Shortlists"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                lineNumber: 317,
+                                lineNumber: 294,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1270,13 +1254,13 @@ function EmployaaHome() {
                                 children: "Built for speed without compromise—every mandate follows a transparent four-stage execution framework."
                             }, void 0, false, {
                                 fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                lineNumber: 318,
+                                lineNumber: 295,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                        lineNumber: 313,
+                        lineNumber: 290,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1302,7 +1286,7 @@ function EmployaaHome() {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                        lineNumber: 335,
+                                        lineNumber: 312,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -1313,7 +1297,7 @@ function EmployaaHome() {
                                         children: st.title
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                        lineNumber: 344,
+                                        lineNumber: 321,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1325,24 +1309,24 @@ function EmployaaHome() {
                                         children: st.detail
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                        lineNumber: 347,
+                                        lineNumber: 324,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, st.step, true, {
                                 fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                lineNumber: 325,
+                                lineNumber: 302,
                                 columnNumber: 13
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                        lineNumber: 323,
+                        lineNumber: 300,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                lineNumber: 312,
+                lineNumber: 289,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -1364,7 +1348,7 @@ function EmployaaHome() {
                                             children: "Interactive Hiring Configurator"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                            lineNumber: 360,
+                                            lineNumber: 337,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -1372,7 +1356,7 @@ function EmployaaHome() {
                                             children: "Configure Your Hiring Brief"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                            lineNumber: 361,
+                                            lineNumber: 338,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1380,13 +1364,13 @@ function EmployaaHome() {
                                             children: "Select your preferred engagement model, seniority band, and hiring volume to generate a tailored Employaa delivery recommendation."
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                            lineNumber: 362,
+                                            lineNumber: 339,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                    lineNumber: 359,
+                                    lineNumber: 336,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1399,7 +1383,7 @@ function EmployaaHome() {
                                             children: "1. Engagement Model"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                            lineNumber: 369,
+                                            lineNumber: 346,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1415,18 +1399,18 @@ function EmployaaHome() {
                                                     children: m
                                                 }, m, false, {
                                                     fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                    lineNumber: 374,
+                                                    lineNumber: 351,
                                                     columnNumber: 19
                                                 }, this))
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                            lineNumber: 372,
+                                            lineNumber: 349,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                    lineNumber: 368,
+                                    lineNumber: 345,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1439,7 +1423,7 @@ function EmployaaHome() {
                                             children: "2. Role Seniority"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                            lineNumber: 388,
+                                            lineNumber: 365,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1456,18 +1440,18 @@ function EmployaaHome() {
                                                     children: lvl
                                                 }, lvl, false, {
                                                     fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                    lineNumber: 393,
+                                                    lineNumber: 370,
                                                     columnNumber: 19
                                                 }, this))
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                            lineNumber: 391,
+                                            lineNumber: 368,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                    lineNumber: 387,
+                                    lineNumber: 364,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1480,7 +1464,7 @@ function EmployaaHome() {
                                             children: "3. Hiring Volume"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                            lineNumber: 407,
+                                            lineNumber: 384,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1497,24 +1481,24 @@ function EmployaaHome() {
                                                     children: vol
                                                 }, vol, false, {
                                                     fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                    lineNumber: 412,
+                                                    lineNumber: 389,
                                                     columnNumber: 19
                                                 }, this))
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                            lineNumber: 410,
+                                            lineNumber: 387,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                    lineNumber: 406,
+                                    lineNumber: 383,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                            lineNumber: 358,
+                            lineNumber: 335,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1538,7 +1522,7 @@ function EmployaaHome() {
                                             children: "Recommended Setup"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                            lineNumber: 428,
+                                            lineNumber: 405,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1550,13 +1534,13 @@ function EmployaaHome() {
                                             children: "Tailored Brief"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                            lineNumber: 431,
+                                            lineNumber: 408,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                    lineNumber: 427,
+                                    lineNumber: 404,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -1567,7 +1551,7 @@ function EmployaaHome() {
                                     children: selectedModel
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                    lineNumber: 438,
+                                    lineNumber: 415,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
@@ -1580,7 +1564,7 @@ function EmployaaHome() {
                                                     children: "✓"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                    lineNumber: 443,
+                                                    lineNumber: 420,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1589,7 +1573,7 @@ function EmployaaHome() {
                                                             children: "Seniority Band:"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                            lineNumber: 445,
+                                                            lineNumber: 422,
                                                             columnNumber: 19
                                                         }, this),
                                                         " ",
@@ -1597,13 +1581,13 @@ function EmployaaHome() {
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                    lineNumber: 444,
+                                                    lineNumber: 421,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                            lineNumber: 442,
+                                            lineNumber: 419,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -1613,7 +1597,7 @@ function EmployaaHome() {
                                                     children: "✓"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                    lineNumber: 449,
+                                                    lineNumber: 426,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1622,7 +1606,7 @@ function EmployaaHome() {
                                                             children: "Target Volume:"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                            lineNumber: 451,
+                                                            lineNumber: 428,
                                                             columnNumber: 19
                                                         }, this),
                                                         " ",
@@ -1630,13 +1614,13 @@ function EmployaaHome() {
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                    lineNumber: 450,
+                                                    lineNumber: 427,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                            lineNumber: 448,
+                                            lineNumber: 425,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -1646,7 +1630,7 @@ function EmployaaHome() {
                                                     children: "✓"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                    lineNumber: 455,
+                                                    lineNumber: 432,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1655,7 +1639,7 @@ function EmployaaHome() {
                                                             children: "Compliance & Screening:"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                            lineNumber: 457,
+                                                            lineNumber: 434,
                                                             columnNumber: 19
                                                         }, this),
                                                         " ",
@@ -1663,19 +1647,19 @@ function EmployaaHome() {
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                                    lineNumber: 456,
+                                                    lineNumber: 433,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                            lineNumber: 454,
+                                            lineNumber: 431,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                    lineNumber: 441,
+                                    lineNumber: 418,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -1684,24 +1668,24 @@ function EmployaaHome() {
                                     children: "Launch Hiring Brief with Employaa →"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                                    lineNumber: 464,
+                                    lineNumber: 441,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                            lineNumber: 426,
+                            lineNumber: 403,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                    lineNumber: 357,
+                    lineNumber: 334,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/app/brands/EmployaaHome.tsx",
-                lineNumber: 356,
+                lineNumber: 333,
                 columnNumber: 7
             }, this)
         ]
@@ -5292,7 +5276,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 function BusinessLogo({ slug, name }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
         className: "business-logo",
-        src: `/company-logos/${slug}.webp`,
+        src: `/company-logos/${slug}.png`,
         alt: `${name} logo`,
         width: 480,
         height: 240
@@ -7017,12 +7001,10 @@ __turbopack_context__.s([
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/image-component.js [app-client] (ecmascript) <export Image as default>");
 ;
 var _s = __turbopack_context__.k.signature();
 "use client";
-;
 ;
 ;
 const heroSlides = [
@@ -7104,7 +7086,7 @@ function HeroSection() {
                     }
                 }, s.image, false, {
                     fileName: "[project]/src/components/home/HeroSection.tsx",
-                    lineNumber: 64,
+                    lineNumber: 63,
                     columnNumber: 9
                 }, this)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7112,32 +7094,7 @@ function HeroSection() {
                 "aria-hidden": "true"
             }, void 0, false, {
                 fileName: "[project]/src/components/home/HeroSection.tsx",
-                lineNumber: 81,
-                columnNumber: 7
-            }, this),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "hero-orbit",
-                "aria-hidden": "true",
-                children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("i", {}, void 0, false, {
-                        fileName: "[project]/src/components/home/HeroSection.tsx",
-                        lineNumber: 85,
-                        columnNumber: 9
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("i", {}, void 0, false, {
-                        fileName: "[project]/src/components/home/HeroSection.tsx",
-                        lineNumber: 86,
-                        columnNumber: 9
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("i", {}, void 0, false, {
-                        fileName: "[project]/src/components/home/HeroSection.tsx",
-                        lineNumber: 87,
-                        columnNumber: 9
-                    }, this)
-                ]
-            }, void 0, true, {
-                fileName: "[project]/src/components/home/HeroSection.tsx",
-                lineNumber: 84,
+                lineNumber: 80,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7148,14 +7105,14 @@ function HeroSection() {
                         children: "Workhour Business"
                     }, void 0, false, {
                         fileName: "[project]/src/components/home/HeroSection.tsx",
-                        lineNumber: 91,
+                        lineNumber: 83,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
                         children: slide.headline
                     }, void 0, false, {
                         fileName: "[project]/src/components/home/HeroSection.tsx",
-                        lineNumber: 92,
+                        lineNumber: 84,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -7163,38 +7120,19 @@ function HeroSection() {
                         children: "Business capability for the complete journey — from the first idea to the next horizon."
                     }, void 0, false, {
                         fileName: "[project]/src/components/home/HeroSection.tsx",
-                        lineNumber: 93,
-                        columnNumber: 9
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                        className: "button button-light",
-                        href: "/about/",
-                        children: [
-                            "About Us ",
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                "aria-hidden": "true",
-                                children: "↗"
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/home/HeroSection.tsx",
-                                lineNumber: 97,
-                                columnNumber: 20
-                            }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/src/components/home/HeroSection.tsx",
-                        lineNumber: 96,
+                        lineNumber: 85,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/home/HeroSection.tsx",
-                lineNumber: 90,
+                lineNumber: 82,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/home/HeroSection.tsx",
-        lineNumber: 55,
+        lineNumber: 54,
         columnNumber: 5
     }, this);
 }

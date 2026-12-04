@@ -148,7 +148,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$SiteFra
 ;
 const metadata = __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$company$2d$site$2d$config$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["activeCompany"] ? {
     icons: {
-        icon: `/company-logos/marks/${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$company$2d$site$2d$config$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["activeCompany"]}.webp`
+        icon: `/company-logos/marks/${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$company$2d$site$2d$config$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["activeCompany"]}.png`
     }
 } : {
     title: {
@@ -226,10 +226,10 @@ function Footer() {
                 className: "MainFooter-module__ck51Oq__footerTop",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
-                        src: "/workhour-business-logo.jpeg",
+                        src: "/workhour-business-logo.png",
                         alt: "Workhour Business",
                         width: 534,
-                        height: 111
+                        height: 130
                     }, void 0, false, {
                         fileName: "[project]/src/components/Footer.tsx",
                         lineNumber: 9,
@@ -581,7 +581,7 @@ function companyLinkProps(slug, path = "/") {
         rel: "noopener"
     };
 }
-const workhourUrl = (("TURBOPACK compile-time value", "http://localhost:3000") || "https://workhourbusiness.vercel.app").replace(/\/+$/, "");
+const workhourUrl = (process.env.NEXT_PUBLIC_WORKHOUR_URL || "https://workhourbusiness.vercel.app").replace(/\/+$/, "");
 const companyDetailPaths = {
     "leaders-pinnacle": "/services/bespoke-corporate-events/",
     elevatrain: "/trainings/mindfulness/"

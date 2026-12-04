@@ -288,8 +288,8 @@ const businesses = {
         title: "Employaa",
         description: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$businesses$2f$company$2d$content$2e$ts__$5b$middleware$5d$__$28$ecmascript$29$__["employaaDescription"],
         image: {
-            src: "/employaa/cover.webp",
-            alt: "Business planning workspace"
+            src: "/business-employaa.webp",
+            alt: "Professionals collaborating in a bright modern office"
         },
         supportImage: {
             src: "/employaa/office-building.webp",
@@ -1815,25 +1815,6 @@ const workspaceSections = [
         paragraphs: [
             "Programmes cover startup and venture scale-up, cross-border market entry and Global Capability Center launches, and partnerships with commercial landlords and channel providers."
         ]
-    },
-    {
-        id: "leadership",
-        title: "Leadership",
-        paragraphs: [],
-        points: [
-            {
-                title: "Dr. Shobhit Gupta",
-                description: "Leads enterprise strategy, multi-city expansion, and institutional partnerships."
-            },
-            {
-                title: "Abhay Singh",
-                description: "Leads workspace architecture, modular infrastructure, and service-level governance."
-            },
-            {
-                title: "Shivani Sangwan",
-                description: "Leads client experience, community hospitality, and virtual office compliance."
-            }
-        ]
     }
 ];
 const travelDestinations = __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$businesses$2f$updated$2d$portfolio$2d$source$2e$json$2e5b$json$5d2e$cjs__$5b$middleware$5d$__$28$ecmascript$29$__["default"].destinations;
@@ -1892,7 +1873,7 @@ function companyLinkProps(slug, path = "/") {
         rel: "noopener"
     };
 }
-const workhourUrl = (("TURBOPACK compile-time value", "http://localhost:3000") || "https://workhourbusiness.vercel.app").replace(/\/+$/, "");
+const workhourUrl = (process.env.NEXT_PUBLIC_WORKHOUR_URL || "https://workhourbusiness.vercel.app").replace(/\/+$/, "");
 const companyDetailPaths = {
     "leaders-pinnacle": "/services/bespoke-corporate-events/",
     elevatrain: "/trainings/mindfulness/"

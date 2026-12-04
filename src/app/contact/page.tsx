@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { companyLinkProps } from "@/lib/company-sites";
 import Image from "next/image";
@@ -26,6 +26,16 @@ export default function ContactPage() {
     message?: string;
   }>({});
   const [status, setStatus] = useState<string | null>(null);
+  const [selectedCompany, setSelectedCompany] = useState<string>("");
+
+  useEffect(() => {
+    const param = new URLSearchParams(window.location.search).get("company");
+    if (!param) return;
+    const match = companyOptions.find(
+      (opt) => opt.toLowerCase() === param.trim().toLowerCase(),
+    );
+    if (match) setSelectedCompany(match);
+  }, []);
 
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -236,7 +246,8 @@ export default function ContactPage() {
               <select
                 id="contact-selected-company"
                 name="selectedCompany"
-                defaultValue=""
+                value={selectedCompany}
+                onChange={(e) => setSelectedCompany(e.target.value)}
                 required
                 aria-invalid={Boolean(errors.selectedCompany)}
                 aria-describedby={

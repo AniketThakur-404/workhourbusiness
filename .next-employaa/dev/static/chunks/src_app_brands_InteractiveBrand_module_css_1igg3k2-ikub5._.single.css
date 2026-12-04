@@ -97,16 +97,21 @@
   min-height: 44px;
   color: var(--brand-ink, #052242);
   cursor: pointer;
+  touch-action: manipulation;
   background: #fff;
   border-radius: 12px;
   padding: 9px 15px;
   font-size: .9375rem;
   font-weight: 600;
-  transition: background-color .2s, color .2s, border-color .2s;
+  transition: background-color .2s, color .2s, border-color .2s, transform .12s;
 }
 
 .InteractiveBrand-module__iFRXnG__pill:hover {
   border-color: var(--brand-accent, #1575d1);
+}
+
+.InteractiveBrand-module__iFRXnG__pill:active {
+  transform: scale(.97);
 }
 
 .InteractiveBrand-module__iFRXnG__pillActive {
@@ -547,6 +552,11 @@
 @media (max-width: 680px) {
   .InteractiveBrand-module__iFRXnG__grid2, .InteractiveBrand-module__iFRXnG__grid3, .InteractiveBrand-module__iFRXnG__grid4, .InteractiveBrand-module__iFRXnG__quadGrid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .InteractiveBrand-module__iFRXnG__brief > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
   }
 }
 

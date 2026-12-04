@@ -3,70 +3,44 @@
 "use strict";
 
 __turbopack_context__.s([
-    "BrandHeroArt",
-    ()=>BrandHeroArt,
     "BrandHeroCopy",
     ()=>BrandHeroCopy
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$shared$2f$lib$2f$app$2d$dynamic$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/shared/lib/app-dynamic.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$render$2f$components$2f$motion$2f$proxy$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/framer-motion/dist/es/render/components/motion/proxy.mjs [app-client] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$utils$2f$use$2d$in$2d$view$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/framer-motion/dist/es/utils/use-in-view.mjs [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$utils$2f$reduced$2d$motion$2f$use$2d$reduced$2d$motion$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/framer-motion/dist/es/utils/reduced-motion/use-reduced-motion.mjs [app-client] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/src/app/brands/CompanySite.module.css [app-client] (css module)");
 ;
-;
-var _s = __turbopack_context__.k.signature(), _s1 = __turbopack_context__.k.signature();
+var _s = __turbopack_context__.k.signature();
 "use client";
 ;
 ;
-;
-;
-const Scene = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$shared$2f$lib$2f$app$2d$dynamic$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"])(()=>__turbopack_context__.A("[project]/src/app/brands/BrandHeroScene.tsx [app-client] (ecmascript, next/dynamic entry, async loader)"), {
-    loadableGenerated: {
-        modules: [
-            "[project]/src/app/brands/BrandHeroScene.tsx [app-client] (ecmascript, next/dynamic entry)"
-        ]
-    },
-    ssr: false
-});
-_c = Scene;
-class SceneFallback extends __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Component"] {
-    state = {
-        failed: false
-    };
-    static getDerivedStateFromError() {
-        return {
-            failed: true
-        };
-    }
-    render() {
-        return this.state.failed ? null : this.props.children;
-    }
-}
 function BrandHeroCopy({ children }) {
     _s();
     const reduced = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$utils$2f$reduced$2d$motion$2f$use$2d$reduced$2d$motion$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useReducedMotion"])();
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$render$2f$components$2f$motion$2f$proxy$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["motion"].div, {
         className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].heroCopy,
-        initial: false,
-        animate: reduced === false ? {
-            y: [
-                8,
-                0
-            ]
-        } : {
+        initial: reduced ? false : {
+            opacity: 0,
+            y: 18
+        },
+        animate: {
+            opacity: 1,
             y: 0
         },
         transition: {
-            duration: 0.38,
-            ease: "easeOut"
+            duration: 0.55,
+            ease: [
+                0.22,
+                1,
+                0.36,
+                1
+            ]
         },
         children: children
     }, void 0, false, {
         fileName: "[project]/src/app/brands/BrandHeroMotion.tsx",
-        lineNumber: 25,
+        lineNumber: 10,
         columnNumber: 5
     }, this);
 }
@@ -75,56 +49,9 @@ _s(BrandHeroCopy, "/JSVQSdN2dVjcj5yyuX/KnOybKE=", false, function() {
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$utils$2f$reduced$2d$motion$2f$use$2d$reduced$2d$motion$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useReducedMotion"]
     ];
 });
-_c1 = BrandHeroCopy;
-function BrandHeroArt() {
-    _s1();
-    const view = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
-    const inView = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$utils$2f$use$2d$in$2d$view$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useInView"])(view);
-    const [enabled, setEnabled] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
-    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
-        "BrandHeroArt.useEffect": ()=>{
-            const media = window.matchMedia("(min-width: 1050px) and (prefers-reduced-motion: no-preference) and (pointer: fine)");
-            const update = {
-                "BrandHeroArt.useEffect.update": ()=>setEnabled(media.matches)
-            }["BrandHeroArt.useEffect.update"];
-            update();
-            media.addEventListener("change", update);
-            return ({
-                "BrandHeroArt.useEffect": ()=>media.removeEventListener("change", update)
-            })["BrandHeroArt.useEffect"];
-        }
-    }["BrandHeroArt.useEffect"], []);
-    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].heroArt,
-        ref: view,
-        "aria-hidden": "true",
-        children: enabled && inView && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(SceneFallback, {
-            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Scene, {}, void 0, false, {
-                fileName: "[project]/src/app/brands/BrandHeroMotion.tsx",
-                lineNumber: 51,
-                columnNumber: 44
-            }, this)
-        }, void 0, false, {
-            fileName: "[project]/src/app/brands/BrandHeroMotion.tsx",
-            lineNumber: 51,
-            columnNumber: 29
-        }, this)
-    }, void 0, false, {
-        fileName: "[project]/src/app/brands/BrandHeroMotion.tsx",
-        lineNumber: 50,
-        columnNumber: 5
-    }, this);
-}
-_s1(BrandHeroArt, "IsoXiqilsLXz0xHdT9Mc6Um3AMY=", false, function() {
-    return [
-        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$utils$2f$use$2d$in$2d$view$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useInView"]
-    ];
-});
-_c2 = BrandHeroArt;
-var _c, _c1, _c2;
-__turbopack_context__.k.register(_c, "Scene");
-__turbopack_context__.k.register(_c1, "BrandHeroCopy");
-__turbopack_context__.k.register(_c2, "BrandHeroArt");
+_c = BrandHeroCopy;
+var _c;
+__turbopack_context__.k.register(_c, "BrandHeroCopy");
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
     __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
 }
@@ -157,19 +84,88 @@ function BrandMain({ children }) {
             const media = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].matchMedia();
             media.add("(prefers-reduced-motion: no-preference)", {
                 "BrandMain.useGSAP": ()=>{
-                    for (const heading of scope.current?.querySelectorAll("section h2") ?? []){
-                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].from(heading, {
-                            y: 14,
-                            duration: 0.45,
-                            ease: "power2.out",
-                            clearProps: "transform",
-                            scrollTrigger: {
-                                trigger: heading,
-                                start: "top 92%",
-                                once: true
+                    const root = scope.current;
+                    if (!root) return;
+                    const sections = root.querySelectorAll("section");
+                    sections.forEach({
+                        "BrandMain.useGSAP": (section)=>{
+                            const rect = section.getBoundingClientRect();
+                            const alreadyVisible = rect.top < window.innerHeight * 0.92;
+                            const headings = section.querySelectorAll("h2, h3");
+                            const copy = section.querySelectorAll("p, .eyebrow");
+                            const items = section.querySelectorAll("li, dl > div, article");
+                            if (alreadyVisible) {
+                                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].from(section, {
+                                    opacity: 0,
+                                    y: 18,
+                                    duration: 0.5,
+                                    ease: "power2.out",
+                                    clearProps: "opacity,transform"
+                                });
+                                return;
                             }
-                        });
-                    }
+                            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].from(section, {
+                                opacity: 0,
+                                y: 24,
+                                duration: 0.6,
+                                ease: "power3.out",
+                                clearProps: "opacity,transform",
+                                scrollTrigger: {
+                                    trigger: section,
+                                    start: "top 90%",
+                                    once: true
+                                }
+                            });
+                            if (headings.length) {
+                                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].from(headings, {
+                                    opacity: 0,
+                                    y: 14,
+                                    duration: 0.5,
+                                    stagger: 0.06,
+                                    ease: "power2.out",
+                                    clearProps: "opacity,transform",
+                                    scrollTrigger: {
+                                        trigger: section,
+                                        start: "top 88%",
+                                        once: true
+                                    }
+                                });
+                            }
+                            if (copy.length) {
+                                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].from(copy, {
+                                    opacity: 0,
+                                    y: 12,
+                                    duration: 0.5,
+                                    stagger: 0.04,
+                                    delay: 0.06,
+                                    ease: "power2.out",
+                                    clearProps: "opacity,transform",
+                                    scrollTrigger: {
+                                        trigger: section,
+                                        start: "top 88%",
+                                        once: true
+                                    }
+                                });
+                            }
+                            if (items.length) {
+                                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].from(items, {
+                                    opacity: 0,
+                                    y: 14,
+                                    duration: 0.45,
+                                    stagger: 0.04,
+                                    delay: 0.08,
+                                    ease: "power2.out",
+                                    clearProps: "opacity,transform",
+                                    scrollTrigger: {
+                                        trigger: section,
+                                        start: "top 88%",
+                                        once: true
+                                    }
+                                });
+                            }
+                        }
+                    }["BrandMain.useGSAP"]);
+                    __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$ScrollTrigger$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["ScrollTrigger"].refresh();
                 }
             }["BrandMain.useGSAP"]);
             return ({
@@ -186,7 +182,7 @@ function BrandMain({ children }) {
         children: children
     }, void 0, false, {
         fileName: "[project]/src/app/brands/BrandMain.tsx",
-        lineNumber: 29,
+        lineNumber: 92,
         columnNumber: 10
     }, this);
 }
@@ -226,7 +222,9 @@ var _s = __turbopack_context__.k.signature();
 function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, sectionLinks }) {
     _s();
     const [mobileOpen, setMobileOpen] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
-    const catalogMenu = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const [dropdownOpen, setDropdownOpen] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
+    const dropdownRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const closeTimer = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
     const primary = [
         {
             href: "/",
@@ -241,11 +239,30 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
         href: "/contact/",
         label: slug === "leaders-pinnacle" ? "Plan an event" : "Contact us"
     };
+    function clearCloseTimer() {
+        if (closeTimer.current) {
+            clearTimeout(closeTimer.current);
+            closeTimer.current = null;
+        }
+    }
+    function openDropdown() {
+        clearCloseTimer();
+        setDropdownOpen(true);
+    }
+    function scheduleCloseDropdown() {
+        clearCloseTimer();
+        closeTimer.current = setTimeout(()=>{
+            setDropdownOpen(false);
+        }, 140);
+    }
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
         "BrandNavigation.useEffect": ()=>{
             function closeCatalog(event) {
-                const menu = catalogMenu.current;
-                if (menu && event.target instanceof Node && !menu.contains(event.target)) menu.open = false;
+                const menu = dropdownRef.current;
+                if (menu && event.target instanceof Node && !menu.contains(event.target)) {
+                    clearCloseTimer();
+                    setDropdownOpen(false);
+                }
             }
             const desktop = window.matchMedia("(min-width: 1100px)");
             const closeSheet = {
@@ -257,6 +274,7 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
             desktop.addEventListener("change", closeSheet);
             return ({
                 "BrandNavigation.useEffect": ()=>{
+                    clearCloseTimer();
                     document.removeEventListener("pointerdown", closeCatalog);
                     desktop.removeEventListener("change", closeSheet);
                 }
@@ -278,12 +296,12 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
                         name: name
                     }, void 0, false, {
                         fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                        lineNumber: 53,
+                        lineNumber: 78,
                         columnNumber: 11
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                    lineNumber: 52,
+                    lineNumber: 77,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
@@ -296,66 +314,88 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
                                 children: label
                             }, href, false, {
                                 fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                lineNumber: 56,
+                                lineNumber: 81,
                                 columnNumber: 45
                             }, this)),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("details", {
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dropdown,
-                            ref: catalogMenu,
+                            ref: dropdownRef,
+                            "data-open": dropdownOpen,
+                            onPointerEnter: (event)=>{
+                                if (event.pointerType === "mouse") openDropdown();
+                            },
+                            onPointerLeave: (event)=>{
+                                if (event.pointerType === "mouse") scheduleCloseDropdown();
+                            },
                             onKeyDown: (event)=>{
-                                if (event.key !== "Escape" || !event.currentTarget.open) return;
-                                event.currentTarget.open = false;
-                                event.currentTarget.querySelector("summary")?.focus();
+                                if (event.key !== "Escape" || !dropdownOpen) return;
+                                setDropdownOpen(false);
+                                dropdownRef.current?.querySelector("a")?.focus();
+                            },
+                            onBlur: (event)=>{
+                                if (!event.currentTarget.contains(event.relatedTarget)) {
+                                    setDropdownOpen(false);
+                                }
                             },
                             children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("summary", {
-                                    children: catalog.label
-                                }, void 0, false, {
-                                    fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                    lineNumber: 62,
-                                    columnNumber: 13
-                                }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dropdownLinks,
-                                    "data-columns": serviceLinks.length > 6,
+                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dropdownTrigger,
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                                             href: catalog.href,
                                             "aria-current": current(catalog.href),
                                             onClick: ()=>{
-                                                if (catalogMenu.current) catalogMenu.current.open = false;
+                                                clearCloseTimer();
+                                                setDropdownOpen(false);
                                             },
-                                            children: [
-                                                "All ",
-                                                catalog.label.toLowerCase()
-                                            ]
-                                        }, void 0, true, {
+                                            children: catalog.label
+                                        }, void 0, false, {
                                             fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                            lineNumber: 64,
+                                            lineNumber: 104,
                                             columnNumber: 15
                                         }, this),
-                                        serviceLinks.map(({ href, label })=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                                href: href,
-                                                "aria-current": current(href),
-                                                onClick: ()=>{
-                                                    if (catalogMenu.current) catalogMenu.current.open = false;
-                                                },
-                                                children: label
-                                            }, href, false, {
-                                                fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                                lineNumber: 68,
-                                                columnNumber: 17
-                                            }, this))
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                            type: "button",
+                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dropdownToggle,
+                                            "aria-label": `Toggle ${catalog.label} menu`,
+                                            "aria-expanded": dropdownOpen,
+                                            onClick: ()=>setDropdownOpen((open)=>!open)
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/app/brands/BrandNavigation.tsx",
+                                            lineNumber: 114,
+                                            columnNumber: 15
+                                        }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                    lineNumber: 63,
+                                    lineNumber: 103,
                                     columnNumber: 13
+                                }, this),
+                                dropdownOpen && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dropdownLinks,
+                                    "data-columns": serviceLinks.length > 6,
+                                    children: serviceLinks.map(({ href, label })=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                            href: href,
+                                            "aria-current": current(href),
+                                            onClick: ()=>{
+                                                clearCloseTimer();
+                                                setDropdownOpen(false);
+                                            },
+                                            children: label
+                                        }, href, false, {
+                                            fileName: "[project]/src/app/brands/BrandNavigation.tsx",
+                                            lineNumber: 125,
+                                            columnNumber: 19
+                                        }, this))
+                                }, void 0, false, {
+                                    fileName: "[project]/src/app/brands/BrandNavigation.tsx",
+                                    lineNumber: 123,
+                                    columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                            lineNumber: 57,
+                            lineNumber: 82,
                             columnNumber: 11
                         }, this),
                         sectionLinks.map(({ href, label })=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -364,7 +404,7 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
                                 children: label
                             }, href, false, {
                                 fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                lineNumber: 72,
+                                lineNumber: 140,
                                 columnNumber: 50
                             }, this)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -374,13 +414,13 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
                             children: contact.label
                         }, void 0, false, {
                             fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                            lineNumber: 73,
+                            lineNumber: 141,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                    lineNumber: 55,
+                    lineNumber: 80,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$sheet$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Sheet"], {
@@ -393,7 +433,7 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
                             children: "Menu"
                         }, void 0, false, {
                             fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                            lineNumber: 77,
+                            lineNumber: 145,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$sheet$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["SheetContent"], {
@@ -406,7 +446,7 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
                                     children: name
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                    lineNumber: 79,
+                                    lineNumber: 147,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
@@ -426,12 +466,12 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
                                                     children: label
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                                    lineNumber: 82,
+                                                    lineNumber: 150,
                                                     columnNumber: 48
                                                 }, this)
                                             }, href, false, {
                                                 fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                                lineNumber: 82,
+                                                lineNumber: 150,
                                                 columnNumber: 17
                                             }, this)),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("details", {
@@ -445,7 +485,7 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                                    lineNumber: 85,
+                                                    lineNumber: 153,
                                                     columnNumber: 17
                                                 }, this),
                                                 serviceLinks.map(({ href, label })=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$sheet$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["SheetClose"], {
@@ -456,51 +496,51 @@ function BrandNavigation({ slug, name, currentPath, catalog, serviceLinks, secti
                                                             children: label
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                                            lineNumber: 87,
+                                                            lineNumber: 155,
                                                             columnNumber: 50
                                                         }, this)
                                                     }, href, false, {
                                                         fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                                        lineNumber: 87,
+                                                        lineNumber: 155,
                                                         columnNumber: 19
                                                     }, this))
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                            lineNumber: 84,
+                                            lineNumber: 152,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                                    lineNumber: 80,
+                                    lineNumber: 148,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                            lineNumber: 78,
+                            lineNumber: 146,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-                    lineNumber: 76,
+                    lineNumber: 144,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-            lineNumber: 51,
+            lineNumber: 76,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/app/brands/BrandNavigation.tsx",
-        lineNumber: 50,
+        lineNumber: 75,
         columnNumber: 5
     }, this);
 }
-_s(BrandNavigation, "/psPgYirW3M534YwYvEK7m2xCFc=");
+_s(BrandNavigation, "BN0P+kzOL0tpf1LlA/d+mMkxLGo=");
 _c = BrandNavigation;
 var _c;
 __turbopack_context__.k.register(_c, "BrandNavigation");
@@ -524,6 +564,9 @@ __turbopack_context__.v({
   "content": "CompanySite-module__BDjiWG__content",
   "dropdown": "CompanySite-module__BDjiWG__dropdown",
   "dropdownLinks": "CompanySite-module__BDjiWG__dropdownLinks",
+  "dropdownReveal": "CompanySite-module__BDjiWG__dropdownReveal",
+  "dropdownToggle": "CompanySite-module__BDjiWG__dropdownToggle",
+  "dropdownTrigger": "CompanySite-module__BDjiWG__dropdownTrigger",
   "feature": "CompanySite-module__BDjiWG__feature",
   "featureFigure": "CompanySite-module__BDjiWG__featureFigure",
   "featurePhoto": "CompanySite-module__BDjiWG__featurePhoto",
@@ -533,7 +576,6 @@ __turbopack_context__.v({
   "headerContact": "CompanySite-module__BDjiWG__headerContact",
   "headerInner": "CompanySite-module__BDjiWG__headerInner",
   "hero": "CompanySite-module__BDjiWG__hero",
-  "heroArt": "CompanySite-module__BDjiWG__heroArt",
   "heroCopy": "CompanySite-module__BDjiWG__heroCopy",
   "logo": "CompanySite-module__BDjiWG__logo",
   "mark": "CompanySite-module__BDjiWG__mark",
@@ -582,7 +624,7 @@ function CompanyWordmark({ slug, name }) {
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
                 className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].mark,
-                src: `/company-logos/marks/${slug}.webp`,
+                src: `/company-logos/marks/${slug}.png`,
                 width: 72,
                 height: 72,
                 alt: ""

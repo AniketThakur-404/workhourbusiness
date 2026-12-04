@@ -26,7 +26,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$Comp
 ;
 ;
 ;
-function BrandHero({ title, description, image, label, compact = false, artwork = false, children }) {
+function BrandHero({ title, description, image, label, compact = false, children }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
         className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$rsc$5d$__$28$css__module$29$__["default"].hero,
         "data-compact": compact,
@@ -40,13 +40,8 @@ function BrandHero({ title, description, image, label, compact = false, artwork 
                 sizes: "100vw"
             }, void 0, false, {
                 fileName: "[project]/src/app/brands/BrandHero.tsx",
-                lineNumber: 26,
+                lineNumber: 24,
                 columnNumber: 7
-            }, this),
-            artwork && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$BrandHeroMotion$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["BrandHeroArt"], {}, void 0, false, {
-                fileName: "[project]/src/app/brands/BrandHero.tsx",
-                lineNumber: 27,
-                columnNumber: 19
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$BrandHeroMotion$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["BrandHeroCopy"], {
                 children: [
@@ -55,21 +50,21 @@ function BrandHero({ title, description, image, label, compact = false, artwork 
                         children: label
                     }, void 0, false, {
                         fileName: "[project]/src/app/brands/BrandHero.tsx",
-                        lineNumber: 29,
+                        lineNumber: 26,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
                         children: title
                     }, void 0, false, {
                         fileName: "[project]/src/app/brands/BrandHero.tsx",
-                        lineNumber: 30,
+                        lineNumber: 27,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                         children: description
                     }, void 0, false, {
                         fileName: "[project]/src/app/brands/BrandHero.tsx",
-                        lineNumber: 31,
+                        lineNumber: 28,
                         columnNumber: 9
                     }, this),
                     children && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -77,19 +72,19 @@ function BrandHero({ title, description, image, label, compact = false, artwork 
                         children: children
                     }, void 0, false, {
                         fileName: "[project]/src/app/brands/BrandHero.tsx",
-                        lineNumber: 32,
+                        lineNumber: 29,
                         columnNumber: 22
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/brands/BrandHero.tsx",
-                lineNumber: 28,
+                lineNumber: 25,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/brands/BrandHero.tsx",
-        lineNumber: 25,
+        lineNumber: 23,
         columnNumber: 5
     }, this);
 }
@@ -98,17 +93,12 @@ function BrandHero({ title, description, image, label, compact = false, artwork 
 "use strict";
 
 __turbopack_context__.s([
-    "BrandHeroArt",
-    ()=>BrandHeroArt,
     "BrandHeroCopy",
     ()=>BrandHeroCopy
 ]);
 // This file is generated by next-core EcmascriptClientReferenceModule.
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$server$2d$dom$2d$turbopack$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-server-dom-turbopack-server.js [app-rsc] (ecmascript)");
 ;
-const BrandHeroArt = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$server$2d$dom$2d$turbopack$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["registerClientReference"])(function() {
-    throw new Error("Attempted to call BrandHeroArt() from the server but BrandHeroArt is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.");
-}, "[project]/src/app/brands/BrandHeroMotion.tsx", "BrandHeroArt");
 const BrandHeroCopy = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$server$2d$dom$2d$turbopack$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["registerClientReference"])(function() {
     throw new Error("Attempted to call BrandHeroCopy() from the server but BrandHeroCopy is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.");
 }, "[project]/src/app/brands/BrandHeroMotion.tsx", "BrandHeroCopy");
@@ -170,6 +160,7 @@ __turbopack_context__.s([
     ()=>CompanyFrame
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/image-component.js [app-rsc] (ecmascript) <export Image as default>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.react-server.js [app-rsc] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$company$2d$sites$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/lib/company-sites.ts [app-rsc] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanyWordmark$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/app/brands/CompanyWordmark.tsx [app-rsc] (ecmascript)");
@@ -187,6 +178,29 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$Comp
 ;
 ;
 ;
+;
+const employaaDropdownServices = [
+    {
+        href: "/services/it-tech-staffing/",
+        label: "Technology, Data & AI"
+    },
+    {
+        href: "/services/executive-search/",
+        label: "Executive & CXO Search"
+    },
+    {
+        href: "/services/contract-hiring/",
+        label: "Contract & Temporary Staffing"
+    },
+    {
+        href: "/services/bulk-hiring/",
+        label: "Bulk, Campus & RPO"
+    },
+    {
+        href: "/services/global-hiring/",
+        label: "Global Remote & Gig Teams"
+    }
+];
 function CompanyFrame({ slug, currentPath = "/", children }) {
     const { title } = __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$businesses$2f$businesses$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["businesses"][slug];
     const catalog = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$company$2d$catalog$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["getCompanyCatalog"])(slug);
@@ -212,7 +226,7 @@ function CompanyFrame({ slug, currentPath = "/", children }) {
                 children: "Skip to content"
             }, void 0, false, {
                 fileName: "[project]/src/app/brands/CompanyFrame.tsx",
-                lineNumber: 31,
+                lineNumber: 40,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$BrandNavigation$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -223,21 +237,21 @@ function CompanyFrame({ slug, currentPath = "/", children }) {
                     href: catalog.href,
                     label: catalog.label
                 },
-                serviceLinks: catalog.services.map(({ id, title })=>({
+                serviceLinks: slug === "employaa" ? employaaDropdownServices : catalog.services.map(({ id, title })=>({
                         href: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$company$2d$catalog$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["servicePath"])(catalog.category, id),
                         label: title
                     })),
                 sectionLinks: sectionLinks
             }, void 0, false, {
                 fileName: "[project]/src/app/brands/CompanyFrame.tsx",
-                lineNumber: 32,
+                lineNumber: 41,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$BrandMain$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                 children: children
             }, currentPath, false, {
                 fileName: "[project]/src/app/brands/CompanyFrame.tsx",
-                lineNumber: 43,
+                lineNumber: 56,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("footer", {
@@ -254,12 +268,12 @@ function CompanyFrame({ slug, currentPath = "/", children }) {
                                 name: title
                             }, void 0, false, {
                                 fileName: "[project]/src/app/brands/CompanyFrame.tsx",
-                                lineNumber: 47,
+                                lineNumber: 60,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/app/brands/CompanyFrame.tsx",
-                            lineNumber: 46,
+                            lineNumber: 59,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
@@ -270,7 +284,7 @@ function CompanyFrame({ slug, currentPath = "/", children }) {
                                     children: "About"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/brands/CompanyFrame.tsx",
-                                    lineNumber: 50,
+                                    lineNumber: 63,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -278,7 +292,7 @@ function CompanyFrame({ slug, currentPath = "/", children }) {
                                     children: catalog.label
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/brands/CompanyFrame.tsx",
-                                    lineNumber: 51,
+                                    lineNumber: 64,
                                     columnNumber: 13
                                 }, this),
                                 sectionLinks.map(({ href, label })=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -286,7 +300,7 @@ function CompanyFrame({ slug, currentPath = "/", children }) {
                                         children: label
                                     }, href, false, {
                                         fileName: "[project]/src/app/brands/CompanyFrame.tsx",
-                                        lineNumber: 53,
+                                        lineNumber: 66,
                                         columnNumber: 15
                                     }, this)),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -294,38 +308,53 @@ function CompanyFrame({ slug, currentPath = "/", children }) {
                                     children: "Contact"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/brands/CompanyFrame.tsx",
-                                    lineNumber: 55,
+                                    lineNumber: 68,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                     href: `${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$company$2d$sites$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["workhourUrl"]}/businesses/`,
-                                    children: "Workhour Business portfolio"
+                                    "aria-label": "Workhour Business portfolio",
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
+                                        src: "/workhour-business-logo.png",
+                                        alt: "Workhour Business portfolio",
+                                        width: 136,
+                                        height: 33,
+                                        style: {
+                                            height: "28px",
+                                            width: "auto",
+                                            display: "block"
+                                        }
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/app/brands/CompanyFrame.tsx",
+                                        lineNumber: 70,
+                                        columnNumber: 15
+                                    }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/brands/CompanyFrame.tsx",
-                                    lineNumber: 56,
+                                    lineNumber: 69,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/brands/CompanyFrame.tsx",
-                            lineNumber: 49,
+                            lineNumber: 62,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/brands/CompanyFrame.tsx",
-                    lineNumber: 45,
+                    lineNumber: 58,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/app/brands/CompanyFrame.tsx",
-                lineNumber: 44,
+                lineNumber: 57,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/brands/CompanyFrame.tsx",
-        lineNumber: 30,
+        lineNumber: 39,
         columnNumber: 5
     }, this);
 }
@@ -417,7 +446,7 @@ function PlanningMarkets() {
                         children: "Group planning markets"
                     }, void 0, false, {
                         fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                        lineNumber: 31,
+                        lineNumber: 32,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -425,7 +454,7 @@ function PlanningMarkets() {
                             "Markets identified in Workhour Business’s expansion plans.",
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                                lineNumber: 34,
+                                lineNumber: 35,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -433,19 +462,19 @@ function PlanningMarkets() {
                                 children: "Contact us to confirm service availability."
                             }, void 0, false, {
                                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                                lineNumber: 35,
+                                lineNumber: 36,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                        lineNumber: 32,
+                        lineNumber: 33,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                lineNumber: 30,
+                lineNumber: 31,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -457,7 +486,7 @@ function PlanningMarkets() {
                                 children: title
                             }, void 0, false, {
                                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                                lineNumber: 41,
+                                lineNumber: 42,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
@@ -465,29 +494,29 @@ function PlanningMarkets() {
                                         children: country
                                     }, country, false, {
                                         fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                                        lineNumber: 43,
+                                        lineNumber: 44,
                                         columnNumber: 41
                                     }, this))
                             }, void 0, false, {
                                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                                lineNumber: 42,
+                                lineNumber: 43,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, title, true, {
                         fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                        lineNumber: 40,
+                        lineNumber: 41,
                         columnNumber: 11
                     }, this))
             }, void 0, false, {
                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                lineNumber: 38,
+                lineNumber: 39,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/brands/CompanyPage.tsx",
-        lineNumber: 29,
+        lineNumber: 30,
         columnNumber: 5
     }, this);
 }
@@ -604,7 +633,7 @@ function CompanyContact({ slug, standalone = false }) {
                     children: standalone ? "Contact details" : updatedProfile?.contactTitle ?? `Contact ${title}`
                 }, void 0, false, {
                     fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                    lineNumber: 119,
+                    lineNumber: 120,
                     columnNumber: 9
                 }, this),
                 updatedProfile && !standalone && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -612,7 +641,7 @@ function CompanyContact({ slug, standalone = false }) {
                     children: updatedProfile.contactDescription
                 }, void 0, false, {
                     fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                    lineNumber: 120,
+                    lineNumber: 121,
                     columnNumber: 43
                 }, this),
                 slug === "employaa" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -620,43 +649,23 @@ function CompanyContact({ slug, standalone = false }) {
                     children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$businesses$2f$employaa$2d$presentation$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["employaaContact"].title
                 }, void 0, false, {
                     fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                    lineNumber: 121,
+                    lineNumber: 122,
                     columnNumber: 33
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$rsc$5d$__$28$css__module$29$__["default"].actions,
-                    children: [
-                        contact?.email && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                            className: "button button-dark",
-                            href: `mailto:${contact.email}`,
-                            children: contact.email
-                        }, void 0, false, {
-                            fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                            lineNumber: 123,
-                            columnNumber: 30
-                        }, this),
-                        contact?.phone && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                            className: contact.email ? "text-link" : "button button-dark",
-                            href: contact.phone.href,
-                            children: contact.phone.label
-                        }, void 0, false, {
-                            fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                            lineNumber: 124,
-                            columnNumber: 30
-                        }, this),
-                        !contact?.email && !contact?.phone && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                            className: "button button-dark",
-                            href: `${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$company$2d$sites$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["workhourUrl"]}/contact/`,
-                            children: "Contact Workhour Business"
-                        }, void 0, false, {
-                            fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                            lineNumber: 126,
-                            columnNumber: 13
-                        }, this)
-                    ]
-                }, void 0, true, {
+                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                        className: "button button-dark",
+                        href: `${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$company$2d$sites$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["workhourUrl"]}/contact/?company=${encodeURIComponent(title)}`,
+                        children: "Contact Workhour Business ↗"
+                    }, void 0, false, {
+                        fileName: "[project]/src/app/brands/CompanyPage.tsx",
+                        lineNumber: 124,
+                        columnNumber: 11
+                    }, this)
+                }, void 0, false, {
                     fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                    lineNumber: 122,
+                    lineNumber: 123,
                     columnNumber: 9
                 }, this),
                 slug === "employaa" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -665,25 +674,25 @@ function CompanyContact({ slug, standalone = false }) {
                         "Website",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                             fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                            lineNumber: 129,
+                            lineNumber: 126,
                             columnNumber: 77
                         }, this),
                         "www.workhourbusiness.com/employaa"
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                    lineNumber: 129,
+                    lineNumber: 126,
                     columnNumber: 33
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/app/brands/CompanyPage.tsx",
-            lineNumber: 118,
+            lineNumber: 119,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/app/brands/CompanyPage.tsx",
-        lineNumber: 117,
+        lineNumber: 118,
         columnNumber: 5
     }, this);
 }
@@ -719,7 +728,7 @@ function AboutContent({ slug, image }) {
                 sections: sections
             }, void 0, false, {
                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                lineNumber: 154,
+                lineNumber: 151,
                 columnNumber: 7
             }, this),
             !company.updatedProfile && original.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("details", {
@@ -729,26 +738,26 @@ function AboutContent({ slug, image }) {
                         children: "Company background"
                     }, void 0, false, {
                         fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                        lineNumber: 157,
+                        lineNumber: 154,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySections$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                         sections: original
                     }, void 0, false, {
                         fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                        lineNumber: 158,
+                        lineNumber: 155,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                lineNumber: 156,
+                lineNumber: 153,
                 columnNumber: 9
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/brands/CompanyPage.tsx",
-        lineNumber: 153,
+        lineNumber: 150,
         columnNumber: 5
     }, this);
 }
@@ -773,7 +782,7 @@ function CompanyPage({ slug, page, content }) {
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                    lineNumber: 182,
+                    lineNumber: 179,
                     columnNumber: 11
                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                     className: "button button-light",
@@ -781,12 +790,12 @@ function CompanyPage({ slug, page, content }) {
                     children: slug === "leaders-pinnacle" ? "Plan an event" : "Contact us"
                 }, void 0, false, {
                     fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                    lineNumber: 184,
+                    lineNumber: 181,
                     columnNumber: 11
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                lineNumber: 180,
+                lineNumber: 177,
                 columnNumber: 7
             }, this),
             slug === "leaders-pinnacle" && page === catalog.category && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -799,20 +808,20 @@ function CompanyPage({ slug, page, content }) {
                                 children: "3"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                                lineNumber: 192,
+                                lineNumber: 189,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                 children: "Regions"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                                lineNumber: 193,
+                                lineNumber: 190,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                        lineNumber: 191,
+                        lineNumber: 188,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -822,20 +831,20 @@ function CompanyPage({ slug, page, content }) {
                                 children: "14"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                                lineNumber: 196,
+                                lineNumber: 193,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                 children: "Hub Cities"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                                lineNumber: 197,
+                                lineNumber: 194,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                        lineNumber: 195,
+                        lineNumber: 192,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -845,20 +854,20 @@ function CompanyPage({ slug, page, content }) {
                                 children: "5"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                                lineNumber: 200,
+                                lineNumber: 197,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                 children: "Event Formats"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                                lineNumber: 201,
+                                lineNumber: 198,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                        lineNumber: 199,
+                        lineNumber: 196,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -868,26 +877,26 @@ function CompanyPage({ slug, page, content }) {
                                 children: "1"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                                lineNumber: 204,
+                                lineNumber: 201,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                 children: "Accountable Partner"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                                lineNumber: 205,
+                                lineNumber: 202,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                        lineNumber: 203,
+                        lineNumber: 200,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                lineNumber: 190,
+                lineNumber: 187,
                 columnNumber: 9
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -898,19 +907,19 @@ function CompanyPage({ slug, page, content }) {
                         image: content.image
                     }, void 0, false, {
                         fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                        lineNumber: 210,
+                        lineNumber: 207,
                         columnNumber: 30
                     }, this),
                     page === catalog.category && (slug === "employaa" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$EmployaaServices$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["EmployaaServiceIndex"], {}, void 0, false, {
                         fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                        lineNumber: 213,
+                        lineNumber: 210,
                         columnNumber: 15
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$ServiceCards$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                         category: catalog.category,
                         services: catalog.services
                     }, void 0, false, {
                         fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                        lineNumber: 214,
+                        lineNumber: 211,
                         columnNumber: 15
                     }, this)),
                     page === "our-global-reach" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Fragment"], {
@@ -919,60 +928,38 @@ function CompanyPage({ slug, page, content }) {
                                 sections: globalDetails
                             }, void 0, false, {
                                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                                lineNumber: 218,
+                                lineNumber: 215,
                                 columnNumber: 13
                             }, this),
-                            slug === "leaders-pinnacle" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(PlanningMarkets, {}, void 0, false, {
-                                fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                                lineNumber: 219,
-                                columnNumber: 44
-                            }, this) : slug === "thinkrunspace" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySections$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
+                            slug === "thinkrunspace" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySections$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                                 sections: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$businesses$2f$updated$2d$portfolios$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["workspaceMarkets"]
                             }, void 0, false, {
                                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                                lineNumber: 220,
+                                lineNumber: 217,
                                 columnNumber: 15
-                            }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Fragment"], {
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$rsc$5d$__$28$css__module$29$__["default"].scopeNote,
-                                        children: "These group planning markets are indicative. Contact the company to discuss service availability in a specific location."
-                                    }, void 0, false, {
-                                        fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                                        lineNumber: 223,
-                                        columnNumber: 17
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySections$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
-                                        sections: groupMarkets
-                                    }, void 0, false, {
-                                        fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                                        lineNumber: 224,
-                                        columnNumber: 17
-                                    }, this)
-                                ]
-                            }, void 0, true, {
+                            }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(PlanningMarkets, {}, void 0, false, {
                                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                                lineNumber: 222,
+                                lineNumber: 219,
                                 columnNumber: 15
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                        lineNumber: 217,
+                        lineNumber: 214,
                         columnNumber: 11
                     }, this),
                     page === "industries" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySections$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                         sections: slug === "leaders-pinnacle" ? company.sections.filter(({ id })=>id === "industries") : industrySections
                     }, void 0, false, {
                         fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                        lineNumber: 230,
+                        lineNumber: 224,
                         columnNumber: 11
                     }, this),
                     page === "events-and-insights" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySections$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                         sections: slug === "leaders-pinnacle" ? company.sections.filter(({ id })=>id === "events-and-insights") : eventSections
                     }, void 0, false, {
                         fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                        lineNumber: 239,
+                        lineNumber: 233,
                         columnNumber: 11
                     }, this),
                     (slug !== "employaa" || page === "contact") && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(CompanyContact, {
@@ -980,19 +967,19 @@ function CompanyPage({ slug, page, content }) {
                         standalone: page === "contact"
                     }, void 0, false, {
                         fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                        lineNumber: 247,
+                        lineNumber: 241,
                         columnNumber: 57
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/brands/CompanyPage.tsx",
-                lineNumber: 209,
+                lineNumber: 206,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/brands/CompanyPage.tsx",
-        lineNumber: 179,
+        lineNumber: 176,
         columnNumber: 5
     }, this);
 }
@@ -1182,6 +1169,9 @@ __turbopack_context__.v({
   "content": "CompanySite-module__BDjiWG__content",
   "dropdown": "CompanySite-module__BDjiWG__dropdown",
   "dropdownLinks": "CompanySite-module__BDjiWG__dropdownLinks",
+  "dropdownReveal": "CompanySite-module__BDjiWG__dropdownReveal",
+  "dropdownToggle": "CompanySite-module__BDjiWG__dropdownToggle",
+  "dropdownTrigger": "CompanySite-module__BDjiWG__dropdownTrigger",
   "feature": "CompanySite-module__BDjiWG__feature",
   "featureFigure": "CompanySite-module__BDjiWG__featureFigure",
   "featurePhoto": "CompanySite-module__BDjiWG__featurePhoto",
@@ -1191,7 +1181,6 @@ __turbopack_context__.v({
   "headerContact": "CompanySite-module__BDjiWG__headerContact",
   "headerInner": "CompanySite-module__BDjiWG__headerInner",
   "hero": "CompanySite-module__BDjiWG__hero",
-  "heroArt": "CompanySite-module__BDjiWG__heroArt",
   "heroCopy": "CompanySite-module__BDjiWG__heroCopy",
   "logo": "CompanySite-module__BDjiWG__logo",
   "mark": "CompanySite-module__BDjiWG__mark",
@@ -1240,7 +1229,7 @@ function CompanyWordmark({ slug, name }) {
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
                 className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$rsc$5d$__$28$css__module$29$__["default"].mark,
-                src: `/company-logos/marks/${slug}.webp`,
+                src: `/company-logos/marks/${slug}.png`,
                 width: 72,
                 height: 72,
                 alt: ""
@@ -1300,8 +1289,19 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$Comp
 ;
 ;
 ;
+const employaaCoreServices = {
+    "tech-hiring": "Technology, Data & AI",
+    "executive-search": "Executive & CXO Search",
+    "contract-staffing": "Contract & Temporary Staffing",
+    "bulk-hiring": "Bulk, Campus & RPO",
+    "global-hiring": "Global Remote & Gig Teams"
+};
 function EmployaaServiceIndex() {
     const { id, title } = __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$businesses$2f$employaa$2d$presentation$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["employaaServicesOverview"];
+    const services = __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$businesses$2f$employaa$2d$presentation$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["employaaServiceSlides"].filter((slide)=>slide.id in employaaCoreServices).map((slide)=>({
+            ...slide,
+            title: employaaCoreServices[slide.id]
+        }));
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
         className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$rsc$5d$__$28$css__module$29$__["default"].section,
         id: id,
@@ -1310,22 +1310,22 @@ function EmployaaServiceIndex() {
                 children: title
             }, void 0, false, {
                 fileName: "[project]/src/app/brands/EmployaaServices.tsx",
-                lineNumber: 9,
+                lineNumber: 24,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$ServiceCards$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                 category: id,
-                services: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$businesses$2f$employaa$2d$presentation$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["employaaServiceSlides"],
+                services: services,
                 showDescriptions: false
             }, void 0, false, {
                 fileName: "[project]/src/app/brands/EmployaaServices.tsx",
-                lineNumber: 10,
+                lineNumber: 25,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/brands/EmployaaServices.tsx",
-        lineNumber: 8,
+        lineNumber: 23,
         columnNumber: 5
     }, this);
 }
@@ -1678,7 +1678,6 @@ function CompanyProfile({ slug }) {
                 description: company.description,
                 image: company.image,
                 label: company.updatedProfile ? company.title : slug === "employaa" ? __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$businesses$2f$employaa$2d$presentation$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["employaaCover"].paragraphs[0] : catalog.tagline,
-                artwork: true,
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                         className: "button button-light",
@@ -1689,7 +1688,7 @@ function CompanyProfile({ slug }) {
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                        lineNumber: 46,
+                        lineNumber: 45,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -1698,7 +1697,7 @@ function CompanyProfile({ slug }) {
                         children: slug === "leaders-pinnacle" ? "Plan an event" : "Contact us"
                     }, void 0, false, {
                         fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                        lineNumber: 47,
+                        lineNumber: 46,
                         columnNumber: 9
                     }, this)
                 ]
@@ -1718,20 +1717,20 @@ function CompanyProfile({ slug }) {
                                     children: "3"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                    lineNumber: 56,
+                                    lineNumber: 55,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     children: "Regions"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                    lineNumber: 57,
+                                    lineNumber: 56,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                            lineNumber: 55,
+                            lineNumber: 54,
                             columnNumber: 15
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1741,20 +1740,20 @@ function CompanyProfile({ slug }) {
                                     children: "14"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                    lineNumber: 60,
+                                    lineNumber: 59,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     children: "Hub Cities"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                    lineNumber: 61,
+                                    lineNumber: 60,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                            lineNumber: 59,
+                            lineNumber: 58,
                             columnNumber: 15
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1764,20 +1763,20 @@ function CompanyProfile({ slug }) {
                                     children: "5"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                    lineNumber: 64,
+                                    lineNumber: 63,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     children: "Event Formats"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                    lineNumber: 65,
+                                    lineNumber: 64,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                            lineNumber: 63,
+                            lineNumber: 62,
                             columnNumber: 15
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1787,26 +1786,26 @@ function CompanyProfile({ slug }) {
                                     children: "1"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                    lineNumber: 68,
+                                    lineNumber: 67,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     children: "Accountable Partner"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                    lineNumber: 69,
+                                    lineNumber: 68,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                            lineNumber: 67,
+                            lineNumber: 66,
                             columnNumber: 15
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                    lineNumber: 54,
+                    lineNumber: 53,
                     columnNumber: 13
                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Fragment"], {
                     children: [
@@ -1817,20 +1816,20 @@ function CompanyProfile({ slug }) {
                                     children: "2"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                    lineNumber: 75,
+                                    lineNumber: 74,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     children: "Engagement Models"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                    lineNumber: 76,
+                                    lineNumber: 75,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                            lineNumber: 74,
+                            lineNumber: 73,
                             columnNumber: 15
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1840,20 +1839,20 @@ function CompanyProfile({ slug }) {
                                     children: "Entry–CXO"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                    lineNumber: 79,
+                                    lineNumber: 78,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     children: "Talent Spectrum"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                    lineNumber: 80,
+                                    lineNumber: 79,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                            lineNumber: 78,
+                            lineNumber: 77,
                             columnNumber: 15
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1863,20 +1862,20 @@ function CompanyProfile({ slug }) {
                                     children: "9"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                    lineNumber: 83,
+                                    lineNumber: 82,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     children: "Hiring Practices"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                    lineNumber: 84,
+                                    lineNumber: 83,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                            lineNumber: 82,
+                            lineNumber: 81,
                             columnNumber: 15
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1886,31 +1885,31 @@ function CompanyProfile({ slug }) {
                                     children: "100%"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                    lineNumber: 87,
+                                    lineNumber: 86,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     children: "Compliance-Led"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                    lineNumber: 88,
+                                    lineNumber: 87,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                            lineNumber: 86,
+                            lineNumber: 85,
                             columnNumber: 15
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                    lineNumber: 73,
+                    lineNumber: 72,
                     columnNumber: 13
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                lineNumber: 52,
+                lineNumber: 51,
                 columnNumber: 9
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1918,15 +1917,15 @@ function CompanyProfile({ slug }) {
                 children: [
                     slug === "employaa" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$EmployaaHome$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                         fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                        lineNumber: 96,
+                        lineNumber: 95,
                         columnNumber: 11
                     }, this) : slug === "inceptura" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$IncepturaHome$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                         fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                        lineNumber: 98,
+                        lineNumber: 97,
                         columnNumber: 11
                     }, this) : slug === "leaders-pinnacle" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$LeadersPinnacleHome$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                         fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                        lineNumber: 100,
+                        lineNumber: 99,
                         columnNumber: 11
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Fragment"], {
                         children: [
@@ -1945,17 +1944,17 @@ function CompanyProfile({ slug }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                        lineNumber: 105,
+                                        lineNumber: 104,
                                         columnNumber: 17
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                    lineNumber: 104,
+                                    lineNumber: 103,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                lineNumber: 103,
+                                lineNumber: 102,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -1969,14 +1968,14 @@ function CompanyProfile({ slug }) {
                                                 children: catalogueInfo?.title ?? catalog.label
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                                lineNumber: 110,
+                                                lineNumber: 109,
                                                 columnNumber: 17
                                             }, this),
                                             catalogueInfo?.paragraphs.map((paragraph)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                     children: paragraph
                                                 }, paragraph, false, {
                                                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                                    lineNumber: 111,
+                                                    lineNumber: 110,
                                                     columnNumber: 63
                                                 }, this)),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -1988,13 +1987,13 @@ function CompanyProfile({ slug }) {
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                                lineNumber: 112,
+                                                lineNumber: 111,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                        lineNumber: 109,
+                                        lineNumber: 108,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$ServiceCards$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -2002,13 +2001,13 @@ function CompanyProfile({ slug }) {
                                         services: catalog.services
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                        lineNumber: 114,
+                                        lineNumber: 113,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                lineNumber: 108,
+                                lineNumber: 107,
                                 columnNumber: 13
                             }, this),
                             slug === "go-travel-global" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2017,24 +2016,24 @@ function CompanyProfile({ slug }) {
                                     destinations: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$businesses$2f$updated$2d$portfolios$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["travelDestinations"]
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                    lineNumber: 116,
+                                    lineNumber: 115,
                                     columnNumber: 77
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                lineNumber: 116,
+                                lineNumber: 115,
                                 columnNumber: 45
                             }, this),
                             slug === "thinkrunspace" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySite$2e$module$2e$css__$5b$app$2d$rsc$5d$__$28$css__module$29$__["default"].section,
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$PortfolioTools$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["WorkspacePlanner"], {}, void 0, false, {
                                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                    lineNumber: 117,
+                                    lineNumber: 116,
                                     columnNumber: 74
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                lineNumber: 117,
+                                lineNumber: 116,
                                 columnNumber: 42
                             }, this),
                             moreSections.map((section)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanySections$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -2047,31 +2046,31 @@ function CompanyProfile({ slug }) {
                                         children: "Explore the workspace network"
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                        lineNumber: 121,
+                                        lineNumber: 120,
                                         columnNumber: 19
                                     }, this)
                                 }, section.id, false, {
                                     fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                                    lineNumber: 119,
+                                    lineNumber: 118,
                                     columnNumber: 15
                                 }, this))
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                        lineNumber: 102,
+                        lineNumber: 101,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$brands$2f$CompanyPage$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["CompanyContact"], {
                         slug: slug
                     }, void 0, false, {
                         fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                        lineNumber: 126,
+                        lineNumber: 125,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/businesses/CompanyProfile.tsx",
-                lineNumber: 94,
+                lineNumber: 93,
                 columnNumber: 7
             }, this)
         ]
@@ -2136,8 +2135,8 @@ const businesses = {
         title: "Employaa",
         description: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$businesses$2f$company$2d$content$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["employaaDescription"],
         image: {
-            src: "/employaa/cover.webp",
-            alt: "Business planning workspace"
+            src: "/business-employaa.webp",
+            alt: "Professionals collaborating in a bright modern office"
         },
         supportImage: {
             src: "/employaa/office-building.webp",
@@ -4532,9 +4531,9 @@ function IntroSection() {
                         className: "intro-brand",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
                             alt: "Workhour Business",
-                            src: "/workhour-business-logo.jpeg",
+                            src: "/workhour-business-logo.png",
                             width: 534,
-                            height: 135
+                            height: 130
                         }, void 0, false, {
                             fileName: "[project]/src/components/home/IntroSection.tsx",
                             lineNumber: 32,

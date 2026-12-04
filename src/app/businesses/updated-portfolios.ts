@@ -184,16 +184,6 @@ export const workspaceSections = [
     title: "Workspace and expansion partnerships",
     paragraphs: ["Programmes cover startup and venture scale-up, cross-border market entry and Global Capability Center launches, and partnerships with commercial landlords and channel providers."],
   },
-  {
-    id: "leadership",
-    title: "Leadership",
-    paragraphs: [],
-    points: [
-      { title: "Dr. Shobhit Gupta", description: "Leads enterprise strategy, multi-city expansion, and institutional partnerships." },
-      { title: "Abhay Singh", description: "Leads workspace architecture, modular infrastructure, and service-level governance." },
-      { title: "Shivani Sangwan", description: "Leads client experience, community hospitality, and virtual office compliance." },
-    ],
-  },
 ] satisfies (ProfileSection & { offerings?: unknown[] })[];
 
 export const travelDestinations = source.destinations;

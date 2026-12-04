@@ -10,7 +10,7 @@ export default function BusinessLogo({
   return (
     <Image
       className="business-logo"
-      src={`/company-logos/${slug}.webp`}
+      src={`/company-logos/${slug}.png`}
       alt={`${name} logo`}
       width={480}
       height={240}

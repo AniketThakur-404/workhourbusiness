@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import Image from "next/image";
 import { useState } from "react";
@@ -114,7 +114,6 @@ export default function PresenceMap() {
       </div>
       <div className="presence-map__country-list">
         <div className="presence-map__list-heading">
-          <p className="eyebrow teal">Planning references</p>
           <h3>Countries named in the supplied material</h3>
         </div>
         {regions.map((region) => (

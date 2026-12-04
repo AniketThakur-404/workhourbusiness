@@ -5,9 +5,6 @@
   width: min(160px, 100%);
   height: auto;
   margin-bottom: 18px;
-  border: 1px solid #dbe5e8;
-  border-radius: 8px;
-  background: #fff;
 }
 
 /* Base variables & Fonts */
@@ -91,6 +88,143 @@ html.lenis, html.lenis body {
 
   .nav .nav-arrow:active {
     background: var(--mint);
+  }
+}
+
+/* Service detail section refinements */
+.service-detail-sections .about-content {
+  padding: 32px 0;
+}
+
+.ServiceDetail-module__PK8x7q__section {
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 20px;
+}
+
+.ServiceDetail-module__PK8x7q__icon {
+  width: 48px;
+  height: 48px;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid #d5e6df;
+}
+
+.ServiceDetail-module__PK8x7q__copy h2 {
+  font-size: clamp(24px, 2.6vw, 34px);
+  line-height: 1.18;
+  margin: 0 0 10px;
+}
+
+.ServiceDetail-module__PK8x7q__copy p {
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .service-detail-sections .about-content {
+    padding: 24px 0;
+  }
+
+  .ServiceDetail-module__PK8x7q__section {
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .ServiceDetail-module__PK8x7q__icon {
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+    border-radius: 10px;
+  }
+
+  .ServiceDetail-module__PK8x7q__copy h2 {
+    font-size: 22px;
+  }
+}
+
+/* Service Capability Cards Grid */
+.service-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 14px;
+  margin: 32px 0 12px;
+}
+
+.service-capability-card {
+  background: #f7faf8;
+  border: 1px solid #dbe5e8;
+  border-radius: 10px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.14s ease;
+}
+
+.service-capability-card:hover {
+  border-color: var(--teal);
+  box-shadow: 0 8px 20px #071a3110;
+  transform: translateY(-2px);
+}
+
+.service-capability-card__head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 2px;
+}
+
+.service-capability-card__head .ServiceDetail-module__PK8x7q__icon {
+  width: 34px;
+  height: 34px;
+  padding: 7px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.service-capability-card__head h2 {
+  flex: 1;
+  min-width: 0;
+}
+
+.service-capability-card__num {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--teal);
+  flex-shrink: 0;
+}
+
+.service-capability-card h2 {
+  font-family: var(--serif);
+  font-size: clamp(19px, 1.8vw, 22px);
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--navy);
+  margin: 0;
+}
+
+.service-capability-card p {
+  color: #5a7076;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .service-cards-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    margin: 24px 0 8px;
+  }
+
+  .service-capability-card {
+    padding: 15px 16px;
+  }
+
+  .service-capability-card h2 {
+    font-size: 19px;
   }
 }
 

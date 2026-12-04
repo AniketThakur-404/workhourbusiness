@@ -5,10 +5,24 @@ import Link from "next/link";
 import { companyLinkProps } from "@/lib/company-sites";
 import Image from "next/image";
 
+const companyOptions = [
+  "Workhour Business (General Enquiry)",
+  "Inceptura",
+  "Leaders Pinnacle",
+  "Employaa",
+  "Elevatrain",
+  "Go Travel Global",
+  "Remunerax",
+  "ThinkRunSpace",
+] as const;
+
 export default function ContactPage() {
   const [errors, setErrors] = useState<{
+    name?: string;
+    phone?: string;
     email?: string;
     company?: string;
+    selectedCompany?: string;
     message?: string;
   }>({});
   const [status, setStatus] = useState<string | null>(null);
@@ -18,16 +32,28 @@ export default function ContactPage() {
     const form = e.currentTarget;
     const data = new FormData(form);
     const email = form.elements.namedItem("email") as HTMLInputElement;
+    const phone = String(data.get("phone") ?? "").trim();
     const nextErrors = {
+      name: String(data.get("name") ?? "").trim()
+        ? undefined
+        : "Enter your name.",
+      phone: !phone
+        ? "Enter your phone number."
+        : phone.replace(/\D/g, "").length < 7
+          ? "Enter a valid phone number."
+          : undefined,
       email: !email.value.trim()
         ? "Enter your email address."
         : email.validity.typeMismatch
           ? "Enter a valid email address."
           : undefined,
-      company: String(data.get("company")).trim()
+      company: String(data.get("company") ?? "").trim()
         ? undefined
         : "Enter your company name.",
-      message: String(data.get("message")).trim()
+      selectedCompany: String(data.get("selectedCompany") ?? "").trim()
+        ? undefined
+        : "Select a company.",
+      message: String(data.get("message") ?? "").trim()
         ? undefined
         : "Enter a message.",
     };
@@ -104,6 +130,56 @@ export default function ContactPage() {
             </p>
 
             <div className="ContactEnquiryForm-module__E-5ava__field">
+              <label htmlFor="contact-name">
+                Name <span aria-hidden="true">*</span>
+              </label>
+              <input
+                id="contact-name"
+                name="name"
+                type="text"
+                required
+                autoComplete="name"
+                aria-invalid={Boolean(errors.name)}
+                aria-describedby={
+                  errors.name ? "contact-name-error" : undefined
+                }
+              />
+              {errors.name && (
+                <p
+                  id="contact-name-error"
+                  className="ContactEnquiryForm-module__E-5ava__error"
+                >
+                  {errors.name}
+                </p>
+              )}
+            </div>
+
+            <div className="ContactEnquiryForm-module__E-5ava__field">
+              <label htmlFor="contact-phone">
+                Phone Number <span aria-hidden="true">*</span>
+              </label>
+              <input
+                id="contact-phone"
+                name="phone"
+                type="tel"
+                required
+                autoComplete="tel"
+                aria-invalid={Boolean(errors.phone)}
+                aria-describedby={
+                  errors.phone ? "contact-phone-error" : undefined
+                }
+              />
+              {errors.phone && (
+                <p
+                  id="contact-phone-error"
+                  className="ContactEnquiryForm-module__E-5ava__error"
+                >
+                  {errors.phone}
+                </p>
+              )}
+            </div>
+
+            <div className="ContactEnquiryForm-module__E-5ava__field">
               <label htmlFor="contact-email">
                 Email <span aria-hidden="true">*</span>
               </label>
@@ -149,6 +225,41 @@ export default function ContactPage() {
                   className="ContactEnquiryForm-module__E-5ava__error"
                 >
                   {errors.company}
+                </p>
+              )}
+            </div>
+
+            <div className="ContactEnquiryForm-module__E-5ava__field ContactEnquiryForm-module__E-5ava__messageField">
+              <label htmlFor="contact-selected-company">
+                Select Company <span aria-hidden="true">*</span>
+              </label>
+              <select
+                id="contact-selected-company"
+                name="selectedCompany"
+                defaultValue=""
+                required
+                aria-invalid={Boolean(errors.selectedCompany)}
+                aria-describedby={
+                  errors.selectedCompany
+                    ? "contact-selected-company-error"
+                    : undefined
+                }
+              >
+                <option value="" disabled>
+                  Choose a Workhour Business company
+                </option>
+                {companyOptions.map((option) => (
+                  <option key={option} value={option}>
+                    {option}
+                  </option>
+                ))}
+              </select>
+              {errors.selectedCompany && (
+                <p
+                  id="contact-selected-company-error"
+                  className="ContactEnquiryForm-module__E-5ava__error"
+                >
+                  {errors.selectedCompany}
                 </p>
               )}
             </div>

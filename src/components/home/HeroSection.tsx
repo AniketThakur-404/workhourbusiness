@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import Link from "next/link";
 import Image from "next/image";
 
 const heroSlides = [
@@ -86,9 +85,6 @@ export default function HeroSection() {
         <p className="hero-sub">
           Business capability for the complete journey — from the first idea to the next horizon.
         </p>
-        <Link className="button button-light" href="/about/">
-          About Us <span aria-hidden="true">↗</span>
-        </Link>
       </div>
     </section>
   );

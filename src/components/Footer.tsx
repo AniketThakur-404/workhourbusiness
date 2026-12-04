@@ -7,10 +7,10 @@ export default function Footer() {
     <footer className="MainFooter-module__ck51Oq__footer">
       <div className="MainFooter-module__ck51Oq__footerTop">
         <Image
-          src="/workhour-business-logo.jpeg"
+          src="/workhour-business-logo.png"
           alt="Workhour Business"
           width={534}
-          height={111}
+          height={130}
         />
         <p>Workhour Business — we power your complete business journey.</p>
       </div>

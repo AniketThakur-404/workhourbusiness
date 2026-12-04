@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import PageBanner from "@/components/PageBanner";
-import ServiceIcon from "./ServiceIcon";
+import ServiceSectionsExplorer from "./ServiceSectionsExplorer";
 import { services, type ServiceSlug } from "./services";
 
 export default function ServiceDetail({ slug }: { slug: ServiceSlug }) {
@@ -42,34 +42,7 @@ export default function ServiceDetail({ slug }: { slug: ServiceSlug }) {
           <h3>Practical benefits</h3>
           <p>{overview.benefits}</p>
         </section>
-        {showSectionLinks && (
-          <nav className="about-jumps" aria-label={`${title} scope sections`}>
-            {sections.map(({ heading }, index) => (
-              <a href={`#service-section-${index}`} key={heading}>
-                {heading}
-              </a>
-            ))}
-          </nav>
-        )}
-        <div className="service-detail-sections">
-          {sections.map(({ heading, paragraphs }, index) => (
-            <section
-              className="about-content service-content ServiceDetail-module__PK8x7q__section"
-              id={`service-section-${index}`}
-              key={heading}
-            >
-              <div className="ServiceDetail-module__PK8x7q__icon">
-                <ServiceIcon slug={slug} />
-              </div>
-              <div className="ServiceDetail-module__PK8x7q__copy">
-                <h2>{heading}</h2>
-                {paragraphs.map((paragraph) => (
-                  <p key={paragraph}>{paragraph}</p>
-                ))}
-              </div>
-            </section>
-          ))}
-        </div>
+        <ServiceSectionsExplorer slug={slug} title={title} sections={sections} />
         <section className="services-contact">
           <p className="eyebrow teal">Next step</p>
           <h2>Explore the right service area.</h2>

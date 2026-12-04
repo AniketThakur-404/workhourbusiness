@@ -31,9 +31,9 @@ export default function IntroSection() {
         <div className="intro-brand">
           <Image
             alt="Workhour Business"
-            src="/workhour-business-logo.jpeg"
+            src="/workhour-business-logo.png"
             width={534}
-            height={135}
+            height={130}
           />
         </div>
       </div>

@@ -237,10 +237,10 @@ export default function Navbar() {
         onClick={closeAll}
       >
         <Image
-          src="/workhour-business-logo.jpeg"
+          src="/workhour-business-logo.png"
           alt="Workhour Business"
           width={534}
-          height={111}
+          height={130}
           preload
         />
       </Link>

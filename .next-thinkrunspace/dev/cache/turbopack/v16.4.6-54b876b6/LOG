@@ -251,3 +251,26 @@ Commit 00000137 2349 keys in 2ms 713µs 100ns
 FAM | META SEQ | SST SEQ         | RANGE
   0 | 00000136 | 00000135 SST    |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb (0 MiB, fresh, 38 bytes, 1 entries, 0 tombstones)
   1 | 00000137 | 00000134 SST    | [==================================================================================================] | 00173b594ac3a27f-ffe168a300551b84 (0 MiB, fresh, 210334 bytes, 2348 entries, 0 tombstones)
+Time 2026-12-04T17:19:49.85802Z
+Commit 00000143 56 keys in 186ms 627µs 600ns
+FAM | META SEQ | SST SEQ         | RANGE
+  0 | 00000141 | 00000140 SST    |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb (0 MiB, fresh, 38 bytes, 1 entries, 0 tombstones)
+  1 | 00000142 | 00000138 SST    |   [================================================================================================] | 06e1d91a0310e68a-ff078261c00f822a (0 MiB, fresh, 26956 bytes, 46 entries, 0 tombstones)
+  2 | 00000143 | 00000139 SST    |      [===================================================================================]           | 0e0f1fd9f8ff8b96-e4d3c05afa1f7325 (0 MiB, fresh, 54171 bytes, 9 entries, 0 tombstones)
+  0 | 00000145 | Compaction:
+  0 | 00000145 | MERGE (1 keys):
+  0 | 00000145 | 00000086 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000145 | 00000101 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000145 | 00000109 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000145 | 00000117 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000145 | 00000129 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000145 | 00000135 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000145 | 00000140 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000145 | 00000144 OUTPUT |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb (compacted)
+Time 2026-12-04T17:19:50.1607519Z
+Commit 00000146 1 keys in 95ms 265µs 600ns
+FAM | META SEQ | SST SEQ         | RANGE
+  0 | 00000145 | 00000144 SST    |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb (0 MiB, compacted, 38 bytes, 1 entries, 0 tombstones)
+  0 | 00000145 | 00000086 00000101 00000109 00000117 00000129 00000135 00000140 OBSOLETE SST
+    |          | 00000086 00000101 00000109 00000117 00000129 00000135 00000140 SST DELETED
+    |          | 00000091 00000102 00000110 00000118 00000130 00000136 00000141 META DELETED

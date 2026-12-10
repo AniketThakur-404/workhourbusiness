@@ -215,11 +215,7 @@ export default function CompanyPage({
         {page === "our-global-reach" && (
           <>
             <CompanySections sections={globalDetails} />
-            {slug === "thinkrunspace" ? (
-              <CompanySections sections={workspaceMarkets} />
-            ) : (
-              <PresenceMap />
-            )}
+            <PresenceMap company={slug} />
           </>
         )}
         {page === "industries" && (

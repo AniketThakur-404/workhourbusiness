@@ -5,10 +5,9 @@ const companySlug = process.env.NEXT_PUBLIC_COMPANY_SLUG;
 
 const nextConfig: NextConfig = {
   ...(isDev && companySlug ? { distDir: `.next-${companySlug}` } : {}),
+  output: "export",
   trailingSlash: true,
   images: { unoptimized: true },
-  cacheComponents: true,
-  partialPrefetching: true,
   turbopack: {
     rules: {
       "src/app/globals.css": {
